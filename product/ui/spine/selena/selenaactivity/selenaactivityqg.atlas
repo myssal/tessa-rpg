@@ -1,0 +1,48 @@
+
+selenaactivityqg.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bianfu1
+  rotate: true
+  xy: 1349, 1938
+  size: 90, 95
+  orig: 90, 95
+  offset: 0, 0
+  index: -1
+bianfu2
+  rotate: false
+  xy: 1446, 1987
+  size: 56, 41
+  orig: 56, 41
+  offset: 0, 0
+  index: -1
+di1
+  rotate: false
+  xy: 2, 1837
+  size: 1345, 191
+  orig: 1345, 191
+  offset: 0, 0
+  index: -1
+youshu
+  rotate: true
+  xy: 850, 2
+  size: 977, 873
+  orig: 977, 890
+  offset: 0, 17
+  index: -1
+youshuyinying
+  rotate: false
+  xy: 850, 981
+  size: 978, 854
+  orig: 982, 869
+  offset: 0, 15
+  index: -1
+zuoshu1yinying
+  rotate: true
+  xy: 2, 816
+  size: 1019, 846
+  orig: 1019, 872
+  offset: 0, 26
+  index: -1

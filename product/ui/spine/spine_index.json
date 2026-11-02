@@ -1238,6 +1238,41 @@
     },
     {
       "version": 1,
+      "source": "skeleton",
+      "name": "2-13spine/hanyingtutorial/hanying2stutorial/hanyingtutorialbg_merge",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "hanyingtutorialbg",
+          "skeleton": "2-13spine/hanyingtutorial/hanying2stutorial/hanyingtutorialbg.json",
+          "atlas": "2-13spine/hanyingtutorial/hanying2stutorial/hanyingtutorialbg.atlas",
+          "position": [-4.123, -1.719],
+          "scale": 0.502,
+          "pivot": [0.5, 0.5]
+        },
+        {
+          "name": "hanyingtutorialqj",
+          "skeleton": "2-13spine/hanyingtutorial/hanying2stutorial/hanyingtutorialqj.json",
+          "atlas": "2-13spine/hanyingtutorial/hanying2stutorial/hanyingtutorialqj.atlas",
+          "position": [-4.123, -1.719],
+          "scale": 0.502,
+          "pivot": [0.5, 0.5]
+        },
+        {
+          "name": "hanyingtutorialrole",
+          "skeleton": "2-13spine/hanyingtutorial/hanying2stutorial/hanyingtutorialrole.json",
+          "atlas": "2-13spine/hanyingtutorial/hanying2stutorial/hanyingtutorialrole.atlas",
+          "position": [-4.123, -1.719],
+          "scale": 0.502,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
       "source": "prefab",
       "name": "2-13spine/rouge3movie/rouge3movie",
       "prefab": "assets/product/ui/spine/2-13spine/rouge3movie/rouge3movie.prefab",
@@ -2810,25 +2845,6 @@
     },
     {
       "version": 1,
-      "source": "skeleton",
-      "name": "3-0spine/chibeizhelogin/chibeizhelogin_role/chibeizhelogin_role",
-      "prefab": null,
-      "size": null,
-      "defaultAnimation": null,
-      "layers": [
-        {
-          "name": "chibeizhelogin_role",
-          "skeleton": "3-0spine/chibeizhelogin/chibeizhelogin_role/chibeizhelogin_role.json",
-          "atlas": "3-0spine/chibeizhelogin/chibeizhelogin_role/chibeizhelogin_role.atlas",
-          "position": [739.193, 714.647],
-          "scale": 1.777,
-          "pivot": [0.5, 0.5]
-        }
-      ],
-      "boneFollowers": []
-    },
-    {
-      "version": 1,
       "source": "prefab",
       "name": "3-0spine/chibeizhetutorial/chibeizhetutorial",
       "prefab": "assets/product/ui/spine/3-0spine/chibeizhetutorial/chibeizhetutorial.prefab",
@@ -3358,7 +3374,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "3-2spine/sailingnaloginv32/sailingnaloginv32bg_glue",
+      "name": "3-2spine/sailingnaloginv32/sailingnaloginv32bg_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -4679,7 +4695,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "3-4spine/weilatutorialv34/weilatutorialv34bg_glue",
+      "name": "3-4spine/weilatutorialv34/weilatutorialv34bg_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -4803,7 +4819,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "3-5spine/guiqiloginv35/guiqiloginv35_bg_glue",
+      "name": "3-5spine/guiqiloginv35/guiqiloginv35_bg_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -4960,7 +4976,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "3-6spine/biankaloginv36/biankaloginv36_bg1_glue",
+      "name": "3-6spine/biankaloginv36/biankaloginv36_bg1_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -6678,25 +6694,25 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "3-7spine/xiezouloginv37/xiezouloginv37bg_glue",
+      "name": "3-7spine/xiezouloginv37/xiezouloginv37bg_merge",
       "prefab": null,
-      "size": null,
+      "size": [1920, 1080],
       "defaultAnimation": null,
       "layers": [
         {
           "name": "xiezouloginv37bg",
           "skeleton": "3-7spine/xiezouloginv37/xiezouloginv37bg.json",
           "atlas": "3-7spine/xiezouloginv37/xiezouloginv37bg.atlas",
-          "position": null,
-          "scale": 1.0,
+          "position": [3.695, -3.438],
+          "scale": 0.502,
           "pivot": [0.5, 0.5]
         },
         {
           "name": "xiezouloginv37role",
           "skeleton": "3-7spine/xiezouloginv37/xiezouloginv37role.json",
           "atlas": "3-7spine/xiezouloginv37/xiezouloginv37role.atlas",
-          "position": null,
-          "scale": 1.0,
+          "position": [3.695, -3.438],
+          "scale": 0.502,
           "pivot": [0.5, 0.5]
         }
       ],
@@ -6858,7 +6874,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "3-8spine/weiluonikaloginv38/weiluonikaloginv38bg_glue",
+      "name": "3-8spine/weiluonikaloginv38/weiluonikaloginv38bg_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -7014,7 +7030,7 @@
     {
       "version": 1,
       "source": "prefab",
-      "name": "3-8spine/weiluonikauiriftv38/weiluonikauiriftv38_glue",
+      "name": "3-8spine/weiluonikauiriftv38/weiluonikauiriftv38_merge",
       "prefab": "assets/product/ui/spine/3-8spine/weiluonikauiriftv38/weiluonikauiriftv38.prefab",
       "size": [1920, 1080],
       "defaultAnimation": "idle",
@@ -7425,7 +7441,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "4-0spine/slifuloginv40/slifuloginv40suipian_glue",
+      "name": "4-0spine/slifuloginv40/slifuloginv40suipian_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -7463,18 +7479,18 @@
           "pivot": [0.5, 0.5]
         },
         {
-          "name": "slifuloginv40role1",
-          "skeleton": "4-0spine/slifuloginv40/slifuloginv40role1.json",
-          "atlas": "4-0spine/slifuloginv40/slifuloginv40role1.atlas",
-          "position": [3.194, 5.283],
-          "scale": 0.511,
-          "pivot": [0.5, 0.5]
-        },
-        {
           "name": "slifuloginv40role2",
           "skeleton": "4-0spine/slifuloginv40/slifuloginv40role2.json",
           "atlas": "4-0spine/slifuloginv40/slifuloginv40role2.atlas",
           "position": [1.149, -0.337],
+          "scale": 0.511,
+          "pivot": [0.5, 0.5]
+        },
+        {
+          "name": "slifuloginv40role1",
+          "skeleton": "4-0spine/slifuloginv40/slifuloginv40role1.json",
+          "atlas": "4-0spine/slifuloginv40/slifuloginv40role1.atlas",
+          "position": [3.194, 5.283],
           "scale": 0.511,
           "pivot": [0.5, 0.5]
         },
@@ -7500,7 +7516,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "4-0spine/uiactivitybosssinglelifuv40eyes_glue",
+      "name": "4-0spine/uiactivitybosssinglelifuv40eyes_merge",
       "prefab": null,
       "size": null,
       "defaultAnimation": null,
@@ -7535,7 +7551,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "4-0spine/uiactivitybosssinglelifuv40role1_glue",
+      "name": "4-0spine/uiactivitybosssinglelifuv40role1_merge",
       "prefab": null,
       "size": null,
       "defaultAnimation": null,
@@ -7903,7 +7919,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "4_2spine/v42login_luosaita/v42login_luosaitabg1_glue",
+      "name": "4_2spine/v42login_luosaita/v42login_luosaitabg1_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -8393,6 +8409,25 @@
     },
     {
       "version": 1,
+      "source": "skeleton",
+      "name": "4_3spine/v43activity_nietiya/v43activity_nietiya/v43activity_nietiyafnui",
+      "prefab": null,
+      "size": null,
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "v43activity_nietiyafnui",
+          "skeleton": "4_3spine/v43activity_nietiya/v43activity_nietiya/v43activity_nietiyafnui.json",
+          "atlas": "4_3spine/v43activity_nietiya/v43activity_nietiya/v43activity_nietiyafnui.atlas",
+          "position": null,
+          "scale": 1.0,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
       "source": "prefab",
       "name": "4_3spine/v43activity_nietiya/v43activity_nietiya_cg",
       "prefab": "assets/product/ui/spine/4_3spine/v43activity_nietiya/v43activity_nietiya_cg.prefab",
@@ -8432,7 +8467,26 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "4_3spine/v43loginnietiya/v43loginnietiya_role_glue",
+      "name": "4_3spine/v43activity_nietiya/v43activity_nietiyafuben/v43activity_nietiyafnui",
+      "prefab": null,
+      "size": null,
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "v43activity_nietiyafnui",
+          "skeleton": "4_3spine/v43activity_nietiya/v43activity_nietiyafuben/v43activity_nietiyafnui.json",
+          "atlas": "4_3spine/v43activity_nietiya/v43activity_nietiyafuben/v43activity_nietiyafnui.atlas",
+          "position": null,
+          "scale": 1.0,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "4_3spine/v43loginnietiya/v43loginnietiya_role_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -8498,7 +8552,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "4_3spine/v43uimainline/v43uimainlinehjs_down_glue",
+      "name": "4_3spine/v43uimainline/v43uimainlinehjs_down_merge",
       "prefab": null,
       "size": null,
       "defaultAnimation": null,
@@ -8657,7 +8711,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "4_4spine/v44login_shenwei/v44login_shenweibg_glue",
+      "name": "4_4spine/v44login_shenwei/v44login_shenweibg_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -8720,7 +8774,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "4_5_spine/v45_login_aerfa/v45_login_aerfa_role_glue",
+      "name": "4_5_spine/v45_login_aerfa/v45_login_aerfa_role_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -9926,34 +9980,16 @@
           "name": "Bg2",
           "texture": "4_6_spine/v46_uiconcertpreheating/v46_tuningstage1_luxiya/v46_tuningstage1_luxiya_bg2.webp",
           "size": [8192.0, 4096.0],
-          "position": [0.0, 0.0],
+          "position": [104.568, 2106.481],
           "alpha": 1.0,
           "under": 0,
-          "follow": { "layer": 0, "bone": "bone" }
-        },
-        {
-          "name": "Bg1",
-          "texture": "4_6_spine/v46_uiconcertpreheating/v46_tuningstage1_luxiya/v46_tuningstage1_luxiya_bg1.webp",
-          "size": [2048.0, 2048.0],
-          "position": [0.0, 0.0],
-          "alpha": 1.0,
-          "under": 0,
-          "follow": { "layer": 0, "bone": "bone" }
-        },
-        {
-          "name": "Fn_2",
-          "texture": "4_6_spine/v46_uiconcertpreheating/v46_tuningstage1_luxiya/v46_tuningstage1_luxiya_fn_2.webp",
-          "size": [2048.0, 2048.0],
-          "position": [0.0, 0.0],
-          "alpha": 1.0,
-          "under": 1,
           "follow": { "layer": 0, "bone": "bone" }
         },
         {
           "name": "Fn_1",
           "texture": "4_6_spine/v46_uiconcertpreheating/v46_tuningstage1_luxiya/v46_tuningstage1_luxiya_fn_1.webp",
           "size": [1024.0, 1024.0],
-          "position": [0.0, 0.0],
+          "position": [-68.344, 1401.598],
           "alpha": 1.0,
           "under": 1,
           "follow": { "layer": 0, "bone": "bone" }
@@ -11119,7 +11155,7 @@
           "name": "Bg",
           "skeleton": "4_7_spine/v47activty_kalienina/v47activty_kalienina_bg.json",
           "atlas": "4_7_spine/v47activty_kalienina/v47activty_kalienina_bg.atlas",
-          "position": [0.986, 16.732],
+          "position": [-2.014, 0.732],
           "scale": 0.205,
           "pivot": [0.5, 0.5],
           "defaultAnimation": "Loop"
@@ -11128,7 +11164,7 @@
           "name": "RoleB",
           "skeleton": "4_7_spine/v47activty_kalienina/v47activty_kalienina_roleb.json",
           "atlas": "4_7_spine/v47activty_kalienina/v47activty_kalienina_roleb.atlas",
-          "position": [0.986, 16.732],
+          "position": [-2.014, 0.732],
           "scale": 0.205,
           "pivot": [0.5, 0.5],
           "defaultAnimation": "Loop"
@@ -11137,7 +11173,7 @@
           "name": "RoleA",
           "skeleton": "4_7_spine/v47activty_kalienina/v47activty_kalienina_rolea.json",
           "atlas": "4_7_spine/v47activty_kalienina/v47activty_kalienina_rolea.atlas",
-          "position": [0.986, 16.732],
+          "position": [-2.014, 0.732],
           "scale": 0.205,
           "pivot": [0.5, 0.5],
           "defaultAnimation": "Loop"
@@ -11146,7 +11182,7 @@
           "name": "Fn",
           "skeleton": "4_7_spine/v47activty_kalienina/v47activty_kalienina_fn.json",
           "atlas": "4_7_spine/v47activty_kalienina/v47activty_kalienina_fn.atlas",
-          "position": [0.986, 16.732],
+          "position": [-2.014, 0.732],
           "scale": 0.205,
           "pivot": [0.5, 0.5],
           "defaultAnimation": "Loop"
@@ -11791,7 +11827,7 @@
     {
       "version": 1,
       "source": "prefab",
-      "name": "activityspine/activitybianka/activitybiankarole_glue",
+      "name": "activityspine/activitybianka/activitybiankarole_merge",
       "prefab": "assets/product/ui/spine/activityspine/activitybianka/activitybiankarole/activitybiankarole.prefab",
       "size": [1920, 1080],
       "defaultAnimation": "loop",
@@ -11988,7 +12024,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "activityspine/activityhakama/activityhakamabg/activityhakamabg",
+      "name": "activityspine/activityhakama/activityhakamaqg_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -11997,8 +12033,16 @@
           "name": "activityhakamabg",
           "skeleton": "activityspine/activityhakama/activityhakamabg/activityhakamabg.json",
           "atlas": "activityspine/activityhakama/activityhakamabg/activityhakamabg.atlas",
-          "position": [-6.421, -8.602],
-          "scale": 0.513,
+          "position": [0.774, -1.095],
+          "scale": 0.506,
+          "pivot": [0.5, 0.5]
+        },
+        {
+          "name": "activityhakamaqg",
+          "skeleton": "activityspine/activityhakama/activityhakamaqg.json",
+          "atlas": "activityspine/activityhakama/activityhakamaqg.atlas",
+          "position": [0.774, -1.095],
+          "scale": 0.506,
           "pivot": [0.5, 0.5]
         }
       ],
@@ -12165,7 +12209,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "activityspine/activityli/activityliqg_glue",
+      "name": "activityspine/activityli/activityliqg_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -12437,7 +12481,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "activityspine/activityspinechunjieqishi/activityqishirole_glue",
+      "name": "activityspine/activityspinechunjieqishi/activityqishirole_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -12464,7 +12508,26 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "activityspine/activityspineyuandan/activityspineyuandanbg/activityspineyuandanbg",
+      "name": "activityspine/activityspineqixi/activityspineqixi/activityspineqixi",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "activityspineqixi",
+          "skeleton": "activityspine/activityspineqixi/activityspineqixi/activityspineqixi.json",
+          "atlas": "activityspine/activityspineqixi/activityspineqixi/activityspineqixi.atlas",
+          "position": [17.259, 27.58],
+          "scale": 0.459,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "activityspine/activityspineyuandan/activityspineyuandanbg_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -12473,8 +12536,16 @@
           "name": "activityspineyuandanbg",
           "skeleton": "activityspine/activityspineyuandan/activityspineyuandanbg/activityspineyuandanbg.json",
           "atlas": "activityspine/activityspineyuandan/activityspineyuandanbg/activityspineyuandanbg.atlas",
-          "position": [7.084, 0.75],
-          "scale": 0.508,
+          "position": [-2.389, -5.721],
+          "scale": 0.502,
+          "pivot": [0.5, 0.5]
+        },
+        {
+          "name": "activityspineyuandanqg",
+          "skeleton": "activityspine/activityspineyuandan/activityspineyuandanqg.json",
+          "atlas": "activityspine/activityspineyuandan/activityspineyuandanqg.atlas",
+          "position": [-23.061, 12.37],
+          "scale": 0.488,
           "pivot": [0.5, 0.5]
         }
       ],
@@ -12542,7 +12613,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "aili/ailalogin/ailaloginbg_glue",
+      "name": "aili/ailalogin/ailaloginbg_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -12656,7 +12727,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "bianka/biankaloginrole_glue",
+      "name": "bianka/biankaloginrole_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -13079,7 +13150,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "kalienina/chaokalieloginrole_glue",
+      "name": "kalienina/chaokalieloginrole_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -13464,6 +13535,33 @@
     },
     {
       "version": 1,
+      "source": "skeleton",
+      "name": "lifu/lifuactivity/lifuactivity/lifuactivitybg_merge",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "lifuactivitybg",
+          "skeleton": "lifu/lifuactivity/lifuactivity/lifuactivitybg.json",
+          "atlas": "lifu/lifuactivity/lifuactivity/lifuactivitybg.atlas",
+          "position": [13.823, 27.729],
+          "scale": 0.253,
+          "pivot": [0.5, 0.5]
+        },
+        {
+          "name": "lifuactivityrole",
+          "skeleton": "lifu/lifuactivity/lifuactivity/lifuactivityrole.json",
+          "atlas": "lifu/lifuactivity/lifuactivity/lifuactivityrole.atlas",
+          "position": [13.823, 27.729],
+          "scale": 0.253,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
       "source": "prefab",
       "name": "login/skeletongraphicloginnew",
       "prefab": "assets/product/ui/spine/login/skeletongraphicloginnew.prefab",
@@ -13564,6 +13662,25 @@
           "scale": 0.4,
           "pivot": [0.5, 0.5],
           "defaultAnimation": "stand"
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "luolan/luolantutorial/luolantutorial/luolantutorial",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "luolantutorial",
+          "skeleton": "luolan/luolantutorial/luolantutorial/luolantutorial.json",
+          "atlas": "luolan/luolantutorial/luolantutorial/luolantutorial.atlas",
+          "position": [-1.624, 24.012],
+          "scale": 0.251,
+          "pivot": [0.5, 0.5]
         }
       ],
       "boneFollowers": []
@@ -13724,6 +13841,25 @@
           "scale": 0.65,
           "pivot": [0.5, 0.5],
           "defaultAnimation": "idle"
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "nier-2bskin/spinenier2bskin1/nier2bskin",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "nier2bskin",
+          "skeleton": "nier-2bskin/spinenier2bskin1/nier2bskin.json",
+          "atlas": "nier-2bskin/spinenier2bskin1/nier2bskin.atlas",
+          "position": [31.895, -18.866],
+          "scale": 0.324,
+          "pivot": [0.5, 0.5]
         }
       ],
       "boneFollowers": []
@@ -13925,6 +14061,52 @@
     },
     {
       "version": 1,
+      "source": "skeleton",
+      "name": "selena/selena_tutorial/selena_tutorial/selena_tutorial",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "selena_tutorial",
+          "skeleton": "selena/selena_tutorial/selena_tutorial/selena_tutorial.json",
+          "atlas": "selena/selena_tutorial/selena_tutorial/selena_tutorial.atlas",
+          "position": [-3.844, -5.961],
+          "scale": 0.251,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "selena/selenaactivity",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "selenaactivitybg",
+          "skeleton": "selena/selenaactivity/selenaactivitybg.json",
+          "atlas": "selena/selenaactivity/selenaactivitybg.atlas",
+          "position": [16.966, 5.096],
+          "scale": 0.5,
+          "pivot": [0.5, 0.5]
+        },
+        {
+          "name": "selenaactivityqg",
+          "skeleton": "selena/selenaactivity/selenaactivityqg.json",
+          "atlas": "selena/selenaactivity/selenaactivityqg.atlas",
+          "position": [16.966, 5.096],
+          "scale": 0.5,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
       "source": "prefab",
       "name": "spineactivity520bg/spineactivity520bg1/spineactivity520bg1",
       "prefab": "assets/product/ui/spine/spineactivity520bg/spineactivity520bg1/spineactivity520bg1.prefab",
@@ -13939,6 +14121,25 @@
           "scale": 1.02,
           "pivot": [0.5, 0.5],
           "defaultAnimation": "loop1"
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "spineactivity520bg/spineactivity520bg2/spineactivity520bg2/spineactivity520bg2",
+      "prefab": null,
+      "size": null,
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "spineactivity520bg2",
+          "skeleton": "spineactivity520bg/spineactivity520bg2/spineactivity520bg2/spineactivity520bg2.json",
+          "atlas": "spineactivity520bg/spineactivity520bg2/spineactivity520bg2/spineactivity520bg2.atlas",
+          "position": null,
+          "scale": 1.0,
+          "pivot": [0.5, 0.5]
         }
       ],
       "boneFollowers": []
@@ -14002,7 +14203,197 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "spinelogin/21haologin/21haologin02_glue",
+      "name": "spinelogin/1-12/denglutu",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "denglutu",
+          "skeleton": "spinelogin/1-12/denglutu.json",
+          "atlas": "spinelogin/1-12/denglutu.atlas",
+          "position": null,
+          "scale": 1.0,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "spinelogin/1-14/luosaita",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "luosaita",
+          "skeleton": "spinelogin/1-14/luosaita.json",
+          "atlas": "spinelogin/1-14/luosaita.atlas",
+          "position": [-4.206, 4.295],
+          "scale": 0.34,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "spinelogin/1-15/qu",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "qu",
+          "skeleton": "spinelogin/1-15/qu.json",
+          "atlas": "spinelogin/1-15/qu.atlas",
+          "position": [1.045, 1.675],
+          "scale": 0.377,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "spinelogin/1-18/sailingna",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "sailingna",
+          "skeleton": "spinelogin/1-18/sailingna.json",
+          "atlas": "spinelogin/1-18/sailingna.atlas",
+          "position": [45.696, 28.833],
+          "scale": 0.251,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "spinelogin/1-19/kuluomus",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "kuluomus",
+          "skeleton": "spinelogin/1-19/kuluomus.json",
+          "atlas": "spinelogin/1-19/kuluomus.atlas",
+          "position": [-20.429, 13.994],
+          "scale": 0.25,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "spinelogin/1-20/21",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "21",
+          "skeleton": "spinelogin/1-20/21.json",
+          "atlas": "spinelogin/1-20/21.atlas",
+          "position": [14.65, -3.14],
+          "scale": 0.254,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "spinelogin/1-22/luolanlogin",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "luolanlogin",
+          "skeleton": "spinelogin/1-22/luolanlogin.json",
+          "atlas": "spinelogin/1-22/luolanlogin.atlas",
+          "position": [-11.754, 50.178],
+          "scale": 0.254,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "spinelogin/1-23/chaolifu",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "chaolifu",
+          "skeleton": "spinelogin/1-23/chaolifu.json",
+          "atlas": "spinelogin/1-23/chaolifu.atlas",
+          "position": [4.896, -0.217],
+          "scale": 0.252,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "spinelogin/1-24/sailina_zhounian",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "sailina_zhounian",
+          "skeleton": "spinelogin/1-24/sailina_zhounian.json",
+          "atlas": "spinelogin/1-24/sailina_zhounian.atlas",
+          "position": [-3.855, 4.913],
+          "scale": 0.252,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "spinelogin/1-25/pulao",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "pulao",
+          "skeleton": "spinelogin/1-25/pulao.json",
+          "atlas": "spinelogin/1-25/pulao.atlas",
+          "position": [3.577, -13.743],
+          "scale": 0.257,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "spinelogin/21haologin/21haologin02_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -14021,6 +14412,68 @@
           "atlas": "spinelogin/21haologin/21haologin02.atlas",
           "position": [-179.023, -59.935],
           "scale": 0.506,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "spinelogin/3-0/chibeizhelogin_bg_merge",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "chibeizhelogin_bg",
+          "skeleton": "spinelogin/3-0/chibeizhelogin_bg.json",
+          "atlas": "spinelogin/3-0/chibeizhelogin_bg.atlas",
+          "position": [5.908, -4.55],
+          "scale": 0.463,
+          "pivot": [0.5, 0.5]
+        },
+        {
+          "name": "chibeizhelogin_role",
+          "skeleton": "3-0spine/chibeizhelogin/chibeizhelogin_role/chibeizhelogin_role.json",
+          "atlas": "3-0spine/chibeizhelogin/chibeizhelogin_role/chibeizhelogin_role.atlas",
+          "position": [109.915, -99.027],
+          "scale": 0.506,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "spinelogin/4-1/buouxiong_loginv41bg_merge",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "buouxiong_loginv41bg",
+          "skeleton": "spinelogin/4-1/buouxiong_loginv41bg.json",
+          "atlas": "spinelogin/4-1/buouxiong_loginv41bg.atlas",
+          "position": [-6.207, 7.656],
+          "scale": 0.505,
+          "pivot": [0.5, 0.5]
+        },
+        {
+          "name": "buouxiong_loginv41fn",
+          "skeleton": "spinelogin/4-1/buouxiong_loginv41fn.json",
+          "atlas": "spinelogin/4-1/buouxiong_loginv41fn.atlas",
+          "position": [-6.207, 7.656],
+          "scale": 0.505,
+          "pivot": [0.5, 0.5]
+        },
+        {
+          "name": "buouxiong_loginv41role",
+          "skeleton": "spinelogin/4-1/buouxiong_loginv41role.json",
+          "atlas": "spinelogin/4-1/buouxiong_loginv41role.atlas",
+          "position": [-6.207, 7.656],
+          "scale": 0.505,
           "pivot": [0.5, 0.5]
         }
       ],
@@ -14048,7 +14501,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "spinelogin/dubianlogin/dubianlogin_glue",
+      "name": "spinelogin/dubianlogin/dubianlogin_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -14094,7 +14547,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "spinelogin/heiyanlogin/heiyanlogin_glue",
+      "name": "spinelogin/heiyanlogin/heiyanlogin_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -14140,7 +14593,7 @@
     {
       "version": 1,
       "source": "skeleton",
-      "name": "spinelogin/lamiyalogin/lamiyaloginbg_glue",
+      "name": "spinelogin/lamiyalogin/lamiyaloginbg_merge",
       "prefab": null,
       "size": [1920, 1080],
       "defaultAnimation": null,
@@ -14216,6 +14669,25 @@
           "atlas": "spinelogin/qulogin/qulogin.atlas",
           "position": [-2.645, 4.548],
           "scale": 0.504,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "summeractivities/summeractivities/summeractivities",
+      "prefab": null,
+      "size": [1920, 1080],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "summeractivities",
+          "skeleton": "summeractivities/summeractivities/summeractivities.json",
+          "atlas": "summeractivities/summeractivities/summeractivities.atlas",
+          "position": [32.797, -0.588],
+          "scale": 0.512,
           "pivot": [0.5, 0.5]
         }
       ],
@@ -14480,6 +14952,25 @@
     {
       "version": 1,
       "source": "skeleton",
+      "name": "uihitmousespine/ajian/ajianihit",
+      "prefab": null,
+      "size": [1000, 1000],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "ajianihit",
+          "skeleton": "uihitmousespine/ajian/ajianihit.json",
+          "atlas": "uihitmousespine/ajian/ajianihit.atlas",
+          "position": null,
+          "scale": 1,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
       "name": "uihitmousespine/ajian/ajianihit/ajianihit",
       "prefab": null,
       "size": [1000, 1000],
@@ -14489,6 +14980,25 @@
           "name": "ajianihit",
           "skeleton": "uihitmousespine/ajian/ajianihit/ajianihit.json",
           "atlas": "uihitmousespine/ajian/ajianihit/ajianihit.atlas",
+          "position": null,
+          "scale": 1,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "uihitmousespine/ajian/ajiannormal",
+      "prefab": null,
+      "size": [1000, 1000],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "ajiannormal",
+          "skeleton": "uihitmousespine/ajian/ajiannormal.json",
+          "atlas": "uihitmousespine/ajian/ajiannormal.atlas",
           "position": null,
           "scale": 1,
           "pivot": [0.5, 0.5]
@@ -14546,6 +15056,44 @@
     },
     {
       "version": 1,
+      "source": "skeleton",
+      "name": "uihitmousespine/bianka/biananka",
+      "prefab": null,
+      "size": [1000, 1000],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "biananka",
+          "skeleton": "uihitmousespine/bianka/biananka.json",
+          "atlas": "uihitmousespine/bianka/biananka.atlas",
+          "position": [-17.234, -506.983],
+          "scale": 0.921,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "uihitmousespine/bianka/bianankahit",
+      "prefab": null,
+      "size": [1000, 1000],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "bianankahit",
+          "skeleton": "uihitmousespine/bianka/bianankahit.json",
+          "atlas": "uihitmousespine/bianka/bianankahit.atlas",
+          "position": [-41, -509],
+          "scale": 1,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
       "source": "prefab",
       "name": "uihitmousespine/buouxiong",
       "prefab": "assets/product/ui/spine/uihitmousespine/buouxiong.prefab",
@@ -14575,6 +15123,44 @@
     },
     {
       "version": 1,
+      "source": "skeleton",
+      "name": "uihitmousespine/buouxiong/buouxiong",
+      "prefab": null,
+      "size": [1000, 1000],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "buouxiong",
+          "skeleton": "uihitmousespine/buouxiong/buouxiong.json",
+          "atlas": "uihitmousespine/buouxiong/buouxiong.atlas",
+          "position": [13, -500],
+          "scale": 1,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "uihitmousespine/buouxiong/buouxionghit",
+      "prefab": null,
+      "size": [1000, 1000],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "buouxionghit",
+          "skeleton": "uihitmousespine/buouxiong/buouxionghit.json",
+          "atlas": "uihitmousespine/buouxiong/buouxionghit.atlas",
+          "position": [8, -503],
+          "scale": 1,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
       "source": "prefab",
       "name": "uihitmousespine/huhu",
       "prefab": "assets/product/ui/spine/uihitmousespine/huhu.prefab",
@@ -14598,6 +15184,44 @@
           "scale": 1,
           "pivot": [0.5, 0.5],
           "defaultAnimation": "NormalLoop"
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "uihitmousespine/huhu/huhu",
+      "prefab": null,
+      "size": [1000, 1000],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "huhu",
+          "skeleton": "uihitmousespine/huhu/huhu.json",
+          "atlas": "uihitmousespine/huhu/huhu.atlas",
+          "position": [26, -386],
+          "scale": 1,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "uihitmousespine/huhu/huhuhit",
+      "prefab": null,
+      "size": [1000, 1000],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "huhuhit",
+          "skeleton": "uihitmousespine/huhu/huhuhit.json",
+          "atlas": "uihitmousespine/huhu/huhuhit.atlas",
+          "position": [0, -375],
+          "scale": 1,
+          "pivot": [0.5, 0.5]
         }
       ],
       "boneFollowers": []
@@ -14656,6 +15280,44 @@
           "scale": 1,
           "pivot": [0.5, 0.5],
           "defaultAnimation": "animation"
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "uihitmousespine/kalie/kalie",
+      "prefab": null,
+      "size": [1000, 1000],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "kalie",
+          "skeleton": "uihitmousespine/kalie/kalie.json",
+          "atlas": "uihitmousespine/kalie/kalie.atlas",
+          "position": [21, -514],
+          "scale": 1,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "uihitmousespine/kalie/kaliehit",
+      "prefab": null,
+      "size": [1000, 1000],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "kaliehit",
+          "skeleton": "uihitmousespine/kalie/kaliehit.json",
+          "atlas": "uihitmousespine/kalie/kaliehit.atlas",
+          "position": [-9, -510],
+          "scale": 1,
+          "pivot": [0.5, 0.5]
         }
       ],
       "boneFollowers": []
@@ -14759,6 +15421,25 @@
     {
       "version": 1,
       "source": "skeleton",
+      "name": "uihitmousespine/wuzang/wuzanghit",
+      "prefab": null,
+      "size": [1000, 1000],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "wuzanghit",
+          "skeleton": "uihitmousespine/wuzang/wuzanghit.json",
+          "atlas": "uihitmousespine/wuzang/wuzanghit.atlas",
+          "position": [0, -30],
+          "scale": 1,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
       "name": "uihitmousespine/wuzang/wuzanghit/wuzanghit",
       "prefab": null,
       "size": [1000, 1000],
@@ -14769,6 +15450,25 @@
           "skeleton": "uihitmousespine/wuzang/wuzanghit/wuzanghit.json",
           "atlas": "uihitmousespine/wuzang/wuzanghit/wuzanghit.atlas",
           "position": null,
+          "scale": 1,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "uihitmousespine/wuzang/wuzangnormal",
+      "prefab": null,
+      "size": [1000, 1000],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "wuzangnormal",
+          "skeleton": "uihitmousespine/wuzang/wuzangnormal.json",
+          "atlas": "uihitmousespine/wuzang/wuzangnormal.atlas",
+          "position": [6, -32],
           "scale": 1,
           "pivot": [0.5, 0.5]
         }
@@ -14819,6 +15519,44 @@
           "scale": 2,
           "pivot": [0.5, 0.5],
           "defaultAnimation": "idle"
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "uihitmousespine/xiezouv36/xiezouv36/uihitmousexiezouv36",
+      "prefab": null,
+      "size": [1000, 1000],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "uihitmousexiezouv36",
+          "skeleton": "uihitmousespine/xiezouv36/xiezouv36/uihitmousexiezouv36.json",
+          "atlas": "uihitmousespine/xiezouv36/xiezouv36/uihitmousexiezouv36.atlas",
+          "position": [24.031, -89.586],
+          "scale": 2,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "uihitmousespine/xiezouv36/xiezouv36/uihitmousexiezouv36_hit",
+      "prefab": null,
+      "size": [1000, 1000],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "uihitmousexiezouv36_hit",
+          "skeleton": "uihitmousespine/xiezouv36/xiezouv36/uihitmousexiezouv36_hit.json",
+          "atlas": "uihitmousespine/xiezouv36/xiezouv36/uihitmousexiezouv36_hit.atlas",
+          "position": [34.091, -134.628],
+          "scale": 2,
+          "pivot": [0.5, 0.5]
         }
       ],
       "boneFollowers": []
@@ -15476,6 +16214,25 @@
     },
     {
       "version": 1,
+      "source": "skeleton",
+      "name": "uispine/uigoldenminerspine/uigoldenminemao/uigoldenminermaorun",
+      "prefab": null,
+      "size": [100, 100],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "uigoldenminermaorun",
+          "skeleton": "uispine/uigoldenminerspine/uigoldenminemao/uigoldenminermaorun.json",
+          "atlas": "uispine/uigoldenminerspine/uigoldenminemao/uigoldenminermaorun.atlas",
+          "position": null,
+          "scale": 0.14,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
       "source": "prefab",
       "name": "uispine/uigoldenminerspine/uigoldenminemao02",
       "prefab": "assets/product/ui/spine/uispine/uigoldenminerspine/uigoldenminemao02.prefab",
@@ -15490,6 +16247,25 @@
           "scale": 0.14,
           "pivot": [0.5, 0.5],
           "defaultAnimation": "run"
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "uispine/uigoldenminerspine/uigoldenminemao02/uigoldenminermao02run",
+      "prefab": null,
+      "size": [100, 100],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "uigoldenminermao02run",
+          "skeleton": "uispine/uigoldenminerspine/uigoldenminemao02/uigoldenminermao02run.json",
+          "atlas": "uispine/uigoldenminerspine/uigoldenminemao02/uigoldenminermao02run.atlas",
+          "position": null,
+          "scale": 0.14,
+          "pivot": [0.5, 0.5]
         }
       ],
       "boneFollowers": []
@@ -15516,6 +16292,25 @@
     },
     {
       "version": 1,
+      "source": "skeleton",
+      "name": "uispine/uigoldenminerspine/uigoldenminemao03/uigoldenminemao03",
+      "prefab": null,
+      "size": [100, 100],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "uigoldenminemao03",
+          "skeleton": "uispine/uigoldenminerspine/uigoldenminemao03/uigoldenminemao03.json",
+          "atlas": "uispine/uigoldenminerspine/uigoldenminemao03/uigoldenminemao03.atlas",
+          "position": null,
+          "scale": 0.14,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
       "source": "prefab",
       "name": "uispine/uigoldenminerspine/uigoldenminemaoef",
       "prefab": "assets/product/ui/spine/uispine/uigoldenminerspine/uigoldenminemaoef.prefab",
@@ -15530,6 +16325,25 @@
           "scale": 0.14,
           "pivot": [0.5, 0.5],
           "defaultAnimation": "run"
+        }
+      ],
+      "boneFollowers": []
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "uispine/uigoldenminerspine/uigoldenminemaoef/uigoldenminermaorun",
+      "prefab": null,
+      "size": [100, 100],
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "uigoldenminermaorun",
+          "skeleton": "uispine/uigoldenminerspine/uigoldenminemaoef/uigoldenminermaorun.json",
+          "atlas": "uispine/uigoldenminerspine/uigoldenminemaoef/uigoldenminermaorun.atlas",
+          "position": null,
+          "scale": 0.14,
+          "pivot": [0.5, 0.5]
         }
       ],
       "boneFollowers": []

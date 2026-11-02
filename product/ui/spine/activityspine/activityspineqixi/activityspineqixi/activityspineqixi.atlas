@@ -1,0 +1,122 @@
+
+activityspineqixi.webp
+size: 2212,1492
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+niao1
+  rotate: false
+  xy: 367, 1444
+  size: 54, 46
+  orig: 62, 47
+  offset: 1, 0
+  index: -1
+niao10
+  rotate: false
+  xy: 172, 1458
+  size: 77, 32
+  orig: 94, 46
+  offset: 15, 14
+  index: -1
+niao2
+  rotate: false
+  xy: 134, 1464
+  size: 36, 26
+  orig: 38, 28
+  offset: 0, 1
+  index: -1
+niao3
+  rotate: false
+  xy: 299, 1445
+  size: 66, 45
+  orig: 67, 47
+  offset: 1, 2
+  index: -1
+niao4
+  rotate: true
+  xy: 27, 1469
+  size: 21, 34
+  orig: 21, 35
+  offset: 0, 1
+  index: -1
+niao5
+  rotate: false
+  xy: 88, 1468
+  size: 44, 22
+  orig: 44, 22
+  offset: 0, 0
+  index: -1
+niao6
+  rotate: false
+  xy: 251, 1450
+  size: 46, 40
+  orig: 56, 57
+  offset: 8, 8
+  index: -1
+niao7
+  rotate: false
+  xy: 2, 1474
+  size: 23, 16
+  orig: 35, 24
+  offset: 0, 0
+  index: -1
+niao9
+  rotate: true
+  xy: 63, 1469
+  size: 21, 23
+  orig: 22, 23
+  offset: 0, 0
+  index: -1
+shuguan
+  rotate: false
+  xy: 423, 842
+  size: 1784, 648
+  orig: 1785, 648
+  offset: 0, 0
+  index: -1
+shuhou
+  rotate: false
+  xy: 2, 2
+  size: 2065, 838
+  orig: 2167, 838
+  offset: 0, 0
+  index: -1
+
+activityspineqixi2.webp
+size: 2844,1032
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+zhongjing
+  rotate: false
+  xy: 2, 2
+  size: 2837, 1026
+  orig: 2837, 1028
+  offset: 0, 0
+  index: -1
+
+activityspineqixi3.webp
+size: 2276,1156
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg
+  rotate: false
+  xy: 2, 2
+  size: 2270, 1151
+  orig: 2270, 1151
+  offset: 0, 0
+  index: -1
+
+activityspineqixi4.webp
+size: 2504,1640
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+shugan1.2
+  rotate: false
+  xy: 2, 2
+  size: 2500, 1636
+  orig: 2890, 1636
+  offset: 26, 0
+  index: -1

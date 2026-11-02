@@ -1,0 +1,153 @@
+
+lifuactivitybg.webp
+size: 2048,512
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+beijing
+  rotate: false
+  xy: 2, 37
+  size: 768, 432
+  orig: 768, 432
+  offset: 0, 0
+  index: -1
+bird1
+  rotate: true
+  xy: 919, 128
+  size: 13, 8
+  orig: 13, 8
+  offset: 0, 0
+  index: -1
+bird10
+  rotate: true
+  xy: 895, 143
+  size: 22, 35
+  orig: 22, 35
+  offset: 0, 0
+  index: -1
+bird12
+  rotate: true
+  xy: 866, 130
+  size: 60, 27
+  orig: 60, 27
+  offset: 0, 0
+  index: -1
+bird13
+  rotate: true
+  xy: 824, 156
+  size: 34, 40
+  orig: 34, 40
+  offset: 0, 0
+  index: -1
+bird14
+  rotate: true
+  xy: 839, 121
+  size: 33, 25
+  orig: 33, 25
+  offset: 0, 0
+  index: -1
+bird15
+  rotate: false
+  xy: 895, 130
+  size: 22, 11
+  orig: 22, 11
+  offset: 0, 0
+  index: -1
+bird16
+  rotate: true
+  xy: 772, 57
+  size: 43, 27
+  orig: 48, 27
+  offset: 0, 0
+  index: -1
+bird17
+  rotate: false
+  xy: 895, 167
+  size: 30, 23
+  orig: 30, 25
+  offset: 0, 2
+  index: -1
+bird18
+  rotate: false
+  xy: 927, 168
+  size: 34, 22
+  orig: 34, 22
+  offset: 0, 0
+  index: -1
+bird19
+  rotate: false
+  xy: 837, 106
+  size: 24, 13
+  orig: 24, 13
+  offset: 0, 0
+  index: -1
+bird2
+  rotate: false
+  xy: 801, 67
+  size: 26, 33
+  orig: 33, 33
+  offset: 6, 0
+  index: -1
+bird3
+  rotate: false
+  xy: 807, 103
+  size: 28, 16
+  orig: 28, 17
+  offset: 0, 1
+  index: -1
+bird4
+  rotate: false
+  xy: 866, 100
+  size: 29, 28
+  orig: 29, 28
+  offset: 0, 0
+  index: -1
+bird5
+  rotate: true
+  xy: 772, 102
+  size: 49, 33
+  orig: 52, 33
+  offset: 0, 0
+  index: -1
+bird6
+  rotate: false
+  xy: 807, 121
+  size: 30, 30
+  orig: 30, 30
+  offset: 0, 0
+  index: -1
+bird8
+  rotate: false
+  xy: 772, 153
+  size: 50, 37
+  orig: 50, 37
+  offset: 0, 0
+  index: -1
+bird9
+  rotate: true
+  xy: 829, 69
+  size: 32, 26
+  orig: 32, 26
+  offset: 0, 0
+  index: -1
+guangsu
+  rotate: false
+  xy: 772, 192
+  size: 314, 277
+  orig: 314, 277
+  offset: 0, 0
+  index: -1
+shuihua
+  rotate: false
+  xy: 1088, 2
+  size: 768, 222
+  orig: 768, 222
+  offset: 0, 0
+  index: -1
+shuimianwu
+  rotate: false
+  xy: 1088, 226
+  size: 768, 243
+  orig: 768, 370
+  offset: 0, 0
+  index: -1

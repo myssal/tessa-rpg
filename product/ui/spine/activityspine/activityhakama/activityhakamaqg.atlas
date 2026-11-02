@@ -1,0 +1,55 @@
+
+activityhakamaqg.webp
+size: 512,128
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+qunzi1
+  rotate: true
+  xy: 70, 63
+  size: 26, 106
+  orig: 26, 109
+  offset: 0, 2
+  index: -1
+qunzi2
+  rotate: true
+  xy: 2, 11
+  size: 50, 144
+  orig: 50, 144
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: true
+  xy: 148, 2
+  size: 55, 271
+  orig: 55, 271
+  offset: 0, 0
+  index: -1
+youshou
+  rotate: true
+  xy: 178, 61
+  size: 28, 94
+  orig: 28, 94
+  offset: 0, 0
+  index: -1
+youxian
+  rotate: true
+  xy: 274, 61
+  size: 28, 59
+  orig: 28, 60
+  offset: 0, 0
+  index: -1
+zuoshou
+  rotate: true
+  xy: 335, 59
+  size: 30, 77
+  orig: 30, 77
+  offset: 0, 0
+  index: -1
+zuoxian
+  rotate: true
+  xy: 2, 66
+  size: 23, 66
+  orig: 23, 66
+  offset: 0, 0
+  index: -1

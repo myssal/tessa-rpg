@@ -1,0 +1,326 @@
+
+luolanlogin.webp
+size: 4064,4004
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_LG
+  rotate: true
+  xy: 615, 3891
+  size: 110, 152
+  orig: 145, 210
+  offset: 15, 28
+  index: -1
+B_deng3
+  rotate: false
+  xy: 2110, 2810
+  size: 1380, 462
+  orig: 3073, 1011
+  offset: 1515, 324
+  index: -1
+B_deng5
+  rotate: false
+  xy: 634, 3576
+  size: 1105, 300
+  orig: 1105, 300
+  offset: 0, 0
+  index: -1
+B_fangpian
+  rotate: false
+  xy: 1448, 3034
+  size: 660, 486
+  orig: 660, 486
+  offset: 0, 0
+  index: -1
+B_guang2
+  rotate: false
+  xy: 2, 2
+  size: 1536, 864
+  orig: 1536, 864
+  offset: 0, 0
+  index: -1
+arm_L
+  rotate: true
+  xy: 3387, 3728
+  size: 273, 589
+  orig: 273, 589
+  offset: 0, 0
+  index: -1
+arm_L2
+  rotate: false
+  xy: 1741, 3522
+  size: 627, 329
+  orig: 627, 329
+  offset: 0, 0
+  index: -1
+arm_R
+  rotate: false
+  xy: 2, 1961
+  size: 673, 606
+  orig: 673, 606
+  offset: 0, 0
+  index: -1
+dao
+  rotate: false
+  xy: 2791, 487
+  size: 1056, 1006
+  orig: 1056, 1006
+  offset: 0, 0
+  index: -1
+face
+  rotate: true
+  xy: 3103, 3731
+  size: 270, 282
+  orig: 270, 282
+  offset: 0, 0
+  index: -1
+houbai
+  rotate: false
+  xy: 2, 2569
+  size: 1646, 463
+  orig: 1646, 463
+  offset: 0, 0
+  index: -1
+mei
+  rotate: false
+  xy: 2, 3956
+  size: 57, 45
+  orig: 57, 45
+  offset: 0, 0
+  index: -1
+qianjing_01
+  rotate: false
+  xy: 2, 868
+  size: 2787, 625
+  orig: 2787, 625
+  offset: 0, 0
+  index: -1
+qianjing_02
+  rotate: true
+  xy: 677, 1701
+  size: 866, 908
+  orig: 866, 908
+  offset: 0, 0
+  index: -1
+qianjing_04
+  rotate: false
+  xy: 2, 3124
+  size: 1444, 450
+  orig: 1444, 450
+  offset: 0, 0
+  index: -1
+qianjing_yanwu
+  rotate: false
+  xy: 1650, 2257
+  size: 1536, 551
+  orig: 1536, 682
+  offset: 0, 0
+  index: -1
+toufa_01
+  rotate: true
+  xy: 2438, 3812
+  size: 189, 213
+  orig: 189, 213
+  offset: 0, 0
+  index: -1
+toufa_03
+  rotate: false
+  xy: 1664, 3878
+  size: 328, 123
+  orig: 328, 123
+  offset: 0, 0
+  index: -1
+toufa_04
+  rotate: false
+  xy: 1994, 3877
+  size: 127, 124
+  orig: 127, 124
+  offset: 0, 0
+  index: -1
+toufa_05
+  rotate: true
+  xy: 123, 3949
+  size: 52, 104
+  orig: 52, 104
+  offset: 0, 0
+  index: -1
+toufa_06
+  rotate: true
+  xy: 1177, 3881
+  size: 120, 252
+  orig: 120, 252
+  offset: 0, 0
+  index: -1
+toufa_07
+  rotate: true
+  xy: 769, 3891
+  size: 110, 259
+  orig: 110, 259
+  offset: 0, 0
+  index: -1
+toufa_08
+  rotate: true
+  xy: 1030, 3884
+  size: 117, 145
+  orig: 117, 145
+  offset: 0, 0
+  index: -1
+toufa_09
+  rotate: true
+  xy: 321, 3906
+  size: 95, 292
+  orig: 149, 292
+  offset: 54, 0
+  index: -1
+toufa_2
+  rotate: false
+  xy: 2123, 3853
+  size: 313, 148
+  orig: 313, 148
+  offset: 0, 0
+  index: -1
+xiashen
+  rotate: false
+  xy: 2611, 1495
+  size: 1065, 760
+  orig: 1065, 760
+  offset: 0, 0
+  index: -1
+xiong
+  rotate: false
+  xy: 3492, 2326
+  size: 570, 946
+  orig: 570, 946
+  offset: 0, 0
+  index: -1
+yan_tx
+  rotate: false
+  xy: 2653, 3797
+  size: 448, 204
+  orig: 448, 204
+  offset: 0, 0
+  index: -1
+yanpi_L
+  rotate: false
+  xy: 61, 3955
+  size: 60, 46
+  orig: 60, 46
+  offset: 0, 0
+  index: -1
+yanpi_R
+  rotate: false
+  xy: 229, 3938
+  size: 90, 63
+  orig: 90, 63
+  offset: 0, 0
+  index: -1
+yidai
+  rotate: true
+  xy: 1431, 3881
+  size: 120, 231
+  orig: 134, 231
+  offset: 0, 0
+  index: -1
+yifu_01
+  rotate: false
+  xy: 1587, 1547
+  size: 1022, 708
+  orig: 1068, 708
+  offset: 46, 0
+  index: -1
+yifu_02
+  rotate: true
+  xy: 2370, 3358
+  size: 437, 640
+  orig: 437, 640
+  offset: 0, 0
+  index: -1
+yixiu_1
+  rotate: true
+  xy: 3012, 3274
+  size: 452, 719
+  orig: 452, 719
+  offset: 0, 0
+  index: -1
+yixiu_R
+  rotate: true
+  xy: 2, 3591
+  size: 298, 630
+  orig: 298, 630
+  offset: 0, 0
+  index: -1
+
+luolanlogin2.webp
+size: 3944,3328
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_guang1
+  rotate: false
+  xy: 2, 936
+  size: 3032, 972
+  orig: 3032, 998
+  offset: 0, 26
+  index: -1
+B_guang3
+  rotate: false
+  xy: 2, 1910
+  size: 2884, 1416
+  orig: 2884, 1416
+  offset: 0, 0
+  index: -1
+beijing
+  rotate: true
+  xy: 3077, 438
+  size: 1536, 864
+  orig: 1536, 864
+  offset: 0, 0
+  index: -1
+qianjing_03
+  rotate: false
+  xy: 2, 2
+  size: 3073, 932
+  orig: 3073, 932
+  offset: 0, 0
+  index: -1
+qianjing_G01
+  rotate: true
+  xy: 2888, 1976
+  size: 1350, 1046
+  orig: 1350, 1046
+  offset: 0, 0
+  index: -1
+
+luolanlogin3.webp
+size: 3664,2660
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_deng1
+  rotate: true
+  xy: 1344, 271
+  size: 1561, 1270
+  orig: 1561, 1270
+  offset: 0, 0
+  index: -1
+B_yuan
+  rotate: true
+  xy: 2616, 2
+  size: 1830, 1043
+  orig: 1830, 1043
+  offset: 0, 0
+  index: -1
+Q_huoxing01
+  rotate: false
+  xy: 2, 1834
+  size: 3073, 823
+  orig: 3073, 823
+  offset: 0, 0
+  index: -1
+qianjing_05
+  rotate: true
+  xy: 2, 210
+  size: 1622, 1340
+  orig: 1622, 1340
+  offset: 0, 0
+  index: -1

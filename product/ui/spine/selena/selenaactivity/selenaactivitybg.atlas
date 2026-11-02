@@ -1,0 +1,125 @@
+
+selenaactivitybg.webp
+size: 2048,2048
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+bg
+  rotate: false
+  xy: 2, 1284
+  size: 1345, 757
+  orig: 1345, 757
+  offset: 0, 0
+  index: -1
+cun
+  rotate: false
+  xy: 2, 466
+  size: 1345, 320
+  orig: 1345, 320
+  offset: 0, 0
+  index: -1
+di2
+  rotate: false
+  xy: 2, 172
+  size: 1345, 292
+  orig: 1345, 292
+  offset: 0, 0
+  index: -1
+di3
+  rotate: false
+  xy: 2, 788
+  size: 1344, 494
+  orig: 1344, 494
+  offset: 0, 0
+  index: -1
+long
+  rotate: true
+  xy: 1349, 563
+  size: 731, 460
+  orig: 731, 460
+  offset: 0, 0
+  index: -1
+long2
+  rotate: true
+  xy: 1349, 1296
+  size: 745, 474
+  orig: 745, 474
+  offset: 0, 0
+  index: -1
+role1.1
+  rotate: false
+  xy: 1825, 1546
+  size: 109, 237
+  orig: 109, 239
+  offset: 0, 2
+  index: -1
+role1.2
+  rotate: true
+  xy: 427, 41
+  size: 129, 142
+  orig: 129, 142
+  offset: 0, 0
+  index: -1
+role2.1
+  rotate: true
+  xy: 281, 56
+  size: 114, 144
+  orig: 116, 144
+  offset: 2, 0
+  index: -1
+role2.2
+  rotate: true
+  xy: 1825, 1392
+  size: 152, 146
+  orig: 152, 146
+  offset: 0, 0
+  index: -1
+role2.3
+  rotate: true
+  xy: 1825, 1309
+  size: 81, 123
+  orig: 81, 123
+  offset: 0, 0
+  index: -1
+role3
+  rotate: false
+  xy: 1936, 1720
+  size: 32, 63
+  orig: 32, 63
+  offset: 0, 0
+  index: -1
+role3.1
+  rotate: false
+  xy: 2, 2
+  size: 25, 62
+  orig: 25, 62
+  offset: 0, 0
+  index: -1
+role3.2
+  rotate: false
+  xy: 571, 136
+  size: 19, 34
+  orig: 20, 34
+  offset: 0, 0
+  index: -1
+yan
+  rotate: false
+  xy: 2, 66
+  size: 277, 104
+  orig: 277, 104
+  offset: 0, 0
+  index: -1
+zuoshu2
+  rotate: false
+  xy: 1349, 152
+  size: 464, 409
+  orig: 464, 422
+  offset: 0, 13
+  index: -1
+zuoshu3
+  rotate: true
+  xy: 1825, 1785
+  size: 256, 215
+  orig: 256, 217
+  offset: 0, 2
+  index: -1

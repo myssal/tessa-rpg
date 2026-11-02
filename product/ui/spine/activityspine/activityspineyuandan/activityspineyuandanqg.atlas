@@ -1,0 +1,76 @@
+
+activityspineyuandanqg.webp
+size: 2048,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+jingyu
+  rotate: true
+  xy: 2, 31
+  size: 988, 577
+  orig: 1008, 593
+  offset: 0, 0
+  index: -1
+jingyuTx2
+  rotate: true
+  xy: 1135, 436
+  size: 228, 208
+  orig: 344, 218
+  offset: 0, 10
+  index: -1
+jingyuTx3
+  rotate: true
+  xy: 1135, 666
+  size: 353, 274
+  orig: 353, 274
+  offset: 0, 0
+  index: -1
+jingyuTx5
+  rotate: true
+  xy: 846, 313
+  size: 706, 287
+  orig: 706, 287
+  offset: 0, 0
+  index: -1
+jingyuwei1
+  rotate: true
+  xy: 1135, 326
+  size: 108, 320
+  orig: 108, 320
+  offset: 0, 0
+  index: -1
+jingyuwei2
+  rotate: true
+  xy: 989, 19
+  size: 44, 235
+  orig: 44, 236
+  offset: 0, 1
+  index: -1
+jingyuwei3
+  rotate: true
+  xy: 989, 65
+  size: 158, 326
+  orig: 158, 327
+  offset: 0, 0
+  index: -1
+jingyuwei4
+  rotate: false
+  xy: 846, 225
+  size: 174, 86
+  orig: 187, 98
+  offset: 13, 0
+  index: -1
+youyuqi
+  rotate: true
+  xy: 581, 210
+  size: 809, 263
+  orig: 809, 265
+  offset: 0, 2
+  index: -1
+zuoyuqi
+  rotate: true
+  xy: 581, 2
+  size: 206, 406
+  orig: 206, 406
+  offset: 0, 0
+  index: -1
