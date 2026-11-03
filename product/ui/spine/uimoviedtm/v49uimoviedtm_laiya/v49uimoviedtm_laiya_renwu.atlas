@@ -1,0 +1,299 @@
+v49uimoviedtm_laiya_renwu.webp
+	size: 2048, 2048
+	filter: Linear, Linear
+	scale: 0.4
+Effect_01
+	bounds: 379, 1472, 85, 156
+Effect_02
+	bounds: 2, 1016, 426, 212
+Effect_03
+	bounds: 1314, 1163, 456, 241
+Effect_hudiejie_01
+	bounds: 751, 1478, 90, 151
+Effect_hudiejie_02
+	bounds: 1698, 1432, 155, 244
+Effect_hudiejie_03
+	bounds: 466, 1484, 69, 134
+Effect_hudiejie_04
+	bounds: 2, 1476, 68, 175
+	offsets: 11, 0, 79, 175
+Effect_hudiejie_05
+	bounds: 650, 143, 163, 306
+	offsets: 12, 0, 175, 306
+Effect_hudiejie_06
+	bounds: 675, 619, 190, 116
+Effect_hudiejie_07
+	bounds: 1385, 199, 283, 129
+	offsets: 29, 13, 312, 150
+Fg_muzhi_01
+	bounds: 815, 90, 144, 228
+	offsets: 9, 6, 153, 234
+Fg_muzhi_03
+	bounds: 2, 149, 220, 234
+Fg_shizhi_new_01
+	bounds: 153, 1550, 142, 113
+Fg_shouzhang_01
+	bounds: 1309, 769, 431, 392
+	rotate: 180
+Fg_shouzhang_01_yinying_01
+	bounds: 248, 1537, 76, 85
+Fg_shouzhang_01_yinying_02
+	bounds: 1942, 1725, 101, 161
+	offsets: 0, 0, 102, 161
+Fg_shouzhang_02
+	bounds: 2, 687, 436, 327
+	offsets: 31, 0, 467, 375
+Fg_shouzhang_02_yinying_01
+	bounds: 576, 1379, 128, 78
+	offsets: 2, 0, 130, 78
+Fg_shouzhang_03
+	bounds: 139, 465, 452, 288
+	offsets: 0, 7, 452, 295
+Fg_wumingzhi_01
+	bounds: 764, 1099, 163, 94
+Fg_wumingzhi_02
+	bounds: 1338, 1091, 68, 70
+	offsets: 0, 6, 68, 76
+Fg_xiaozhi_01
+	bounds: 243, 1252, 137, 102
+Fg_xiaozhi_new_01
+	bounds: 1287, 1422, 85, 86
+Fg_xiuzi_shang
+	bounds: 1089, 417, 323, 247
+	offsets: 0, 0, 338, 247
+	rotate: 180
+Fg_xiuzi_xia
+	bounds: 1085, 1711, 193, 148
+	offsets: 3, 0, 196, 148
+Fg_zhongzhi_04
+	bounds: 2, 1262, 50, 85
+Fg_zhongzhi_new_01
+	bounds: 1561, 1044, 127, 117
+Role_ceyanjian_L
+	bounds: 1293, 1833, 25, 34
+	offsets: 1, 0, 26, 34
+Role_ceyanjian_R
+	bounds: 1846, 1863, 24, 23
+Role_erhuan_L
+	bounds: 1136, 824, 78, 93
+	offsets: 0, 0, 78, 100
+Role_erhuan_R
+	bounds: 1393, 806, 101, 106
+Role_faka_01
+	bounds: 749, 1051, 62, 105
+Role_faka_02
+	bounds: 884, 784, 80, 130
+Role_gaoguang_L_01
+	bounds: 1309, 1874, 18, 12
+Role_gaoguang_L_02
+	bounds: 1976, 1845, 53, 41
+Role_gaoguang_R_01
+	bounds: 1768, 1838, 58, 48
+Role_gaoguang_R_02
+	bounds: 1339, 1876, 11, 10
+Role_jiemao_L_shang_01
+	bounds: 869, 1821, 104, 41
+Role_jiemao_L_shang_02
+	bounds: 457, 1092, 152, 67
+Role_jiemao_R_01
+	bounds: 1671, 1862, 71, 24
+Role_jiemao_R_02
+	bounds: 1613, 1836, 150, 50
+Role_jiemao_xia_02
+	bounds: 67, 1828, 91, 32
+	offsets: 3, 0, 94, 32
+Role_jiemao_xia_L_01
+	bounds: 1955, 1869, 39, 17
+Role_jiemao_xia_L_02
+	bounds: 1504, 1859, 100, 27
+	offsets: 0, 1, 100, 28
+Role_jiemao_xia_R_01
+	bounds: 1740, 1870, 35, 16
+Role_lian
+	bounds: 1193, 1405, 481, 575
+	rotate: 270
+Role_lingzi_ R_shang
+	bounds: 297, 1409, 70, 212
+Role_lingzi_L
+	bounds: 1241, 21, 218, 238
+	rotate: 90
+Role_lingzi_R_xia
+	bounds: 164, 875, 126, 139
+Role_meimao_L_shang
+	bounds: 1049, 1860, 144, 26
+	rotate: 180
+Role_meimao_L_xia
+	bounds: 1024, 1860, 144, 26
+Role_meimao_R_shang
+	bounds: 1196, 1859, 135, 27
+	offsets: 0, 0, 142, 27
+	rotate: 180
+Role_meimao_R_xia
+	bounds: 1158, 1860, 134, 26
+	offsets: 0, 0, 142, 26
+Role_meimao_yinying_L
+	bounds: 2, 1815, 76, 45
+	offsets: 0, 0, 77, 45
+Role_meimao_yinying_R
+	bounds: 1002, 1826, 84, 36
+	offsets: 0, 0, 94, 36
+Role_shenti
+	bounds: 2, 1417, 1092, 395
+Role_shuangyanpi_L_01
+	bounds: 1322, 1812, 74, 15
+	rotate: 270
+Role_shuangyanpi_L_02
+	bounds: 127, 1832, 52, 28
+Role_shuangyanpi_R_01
+	bounds: 465, 1870, 86, 16
+Role_shuangyanpi_R_02
+	bounds: 722, 1873, 76, 13
+Role_tongkong_L
+	bounds: 1111, 1306, 78, 65
+	offsets: 0, 0, 85, 65
+Role_tongkong_R
+	bounds: 369, 1406, 77, 64
+Role_toufa_01
+	bounds: 2, 19, 110, 255
+Role_toufa_02
+	bounds: 1326, 423, 98, 170
+Role_toufa_03
+	bounds: 291, 178, 139, 378
+	rotate: 90
+Role_toufa_04
+	bounds: 329, 857, 239, 411
+	rotate: 90
+Role_toufa_05
+	bounds: 1558, 84, 317, 407
+	offsets: 0, 0, 318, 412
+	rotate: 90
+Role_toufa_06
+	bounds: 849, 785, 149, 296
+	offsets: 0, 5, 151, 301
+	rotate: 90
+Role_toufa_07
+	bounds: 864, 616, 54, 186
+Role_toufa_08
+	bounds: 1785, 1265, 94, 295
+Role_toufa_09
+	bounds: 734, 930, 258, 579
+	offsets: 6, 0, 264, 579
+	rotate: 270
+Role_toufa_10
+	bounds: 345, 1826, 60, 399
+	rotate: 90
+Role_toufa_11
+	bounds: 707, 358, 170, 390
+	rotate: 90
+Role_toufa_12
+	bounds: 1183, 1215, 130, 164
+Role_toufa_13
+	bounds: 1198, 1119, 114, 109
+Role_toufa_14
+	bounds: 1339, 1838, 39, 48
+Role_toufa_15
+	bounds: 39, 291, 197, 633
+	rotate: 90
+Role_toufa_16
+	bounds: 1475, 581, 152, 440
+	offsets: 0, 0, 169, 440
+	rotate: 90
+Role_toufa_17
+	bounds: 2, 578, 51, 180
+Role_toufa_18
+	bounds: 740, 1815, 71, 311
+	offsets: 15, 14, 86, 325
+	rotate: 270
+Role_toufa_19
+	bounds: 74, 12, 96, 227
+Role_toufa_20
+	bounds: 825, 261, 154, 391
+	offsets: 2, 22, 156, 414
+	rotate: 90
+Role_toufa_21
+	bounds: 526, 819, 158, 246
+	rotate: 90
+Role_toufa_22
+	bounds: 1810, 430, 236, 447
+	offsets: 0, 0, 236, 456
+Role_toufa_23
+	bounds: 1842, 1399, 47, 152
+Role_toufa_24
+	bounds: 1824, 1855, 19, 31
+Role_toufa_25
+	bounds: 48, 1497, 55, 92
+Role_toufa_26
+	bounds: 1952, 1297, 94, 113
+Role_toufa_27
+	bounds: 1228, 1201, 85, 136
+Role_toufa_28
+	bounds: 404, 417, 243, 115
+Role_toufa_29
+	bounds: 1174, 155, 245, 276
+	offsets: 0, 0, 260, 276
+	rotate: 90
+Role_toufa_30
+	bounds: 1285, 302, 307, 578
+	rotate: 90
+Role_toufa_31
+	bounds: 914, 463, 304, 720
+	offsets: 0, 12, 304, 732
+	rotate: 270
+Role_toufa_32
+	bounds: 195, 26, 457, 157
+Role_toufa_33
+	bounds: 1482, 135, 323, 563
+	rotate: 270
+Role_toufa_34
+	bounds: 1644, 406, 130, 173
+Role_toufa_35
+	bounds: 439, 657, 443, 298
+Role_toufa_37
+	bounds: 950, 678, 441, 278
+	rotate: 180
+Role_toufa_38
+	bounds: 744, 1100, 466, 352
+Role_toufa_39
+	bounds: 2, 1137, 773, 641
+	rotate: 180
+Role_toufa_40
+	bounds: 852, 2, 413, 392
+	rotate: 90
+Role_toufa_41
+	bounds: 1708, 900, 338, 325
+	offsets: 0, 0, 339, 325
+Role_toufa_42
+	bounds: 1701, 788, 149, 117
+Role_toufa_43
+	bounds: 844, 1372, 347, 469
+	rotate: 270
+Role_toufa_44
+	bounds: 2, 306, 280, 583
+	rotate: 270
+Role_toufa_45
+	bounds: 1716, 1245, 292, 641
+	offsets: 0, 5, 292, 646
+Role_toufa_46
+	bounds: 1528, 67, 151, 383
+	rotate: 90
+Role_toufa_hou_01
+	bounds: 427, 498, 204, 518
+	rotate: 270
+Role_toufa_hou_02
+	bounds: 1407, 643, 154, 556
+	rotate: 90
+Role_toufa_yinying_01
+	bounds: 1887, 151, 158, 273
+Role_toufa_yinying_02
+	bounds: 2, 1249, 242, 248
+	offsets: 0, 2, 242, 250
+Role_toufa_yinying_03
+	bounds: 2, 658, 119, 210
+Role_yanbai_L
+	bounds: 1926, 1235, 119, 60
+Role_yanbai_R
+	bounds: 614, 1815, 117, 58
+Role_zui
+	bounds: 804, 1817, 88, 46
+kuang_shang
+	bounds: 2, 1862, 461, 24

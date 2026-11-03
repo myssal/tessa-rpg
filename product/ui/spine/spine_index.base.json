@@ -1915,7 +1915,7 @@
       "name": "2-15spine/uimoviespine/alphaskinspine/alphaskinautowindow",
       "prefab": "assets/product/ui/spine/2-15spine/uimoviespine/alphaskinspine/alphaskinautowindow.prefab",
       "size": [1518, 856],
-      "defaultAnimation": null,
+      "defaultAnimation": "idle",
       "layers": [
         {
           "name": "Bg",
@@ -1923,7 +1923,8 @@
           "atlas": "2-15spine/uimoviespine/alphaskinspine/alphaskinspinebg.atlas",
           "position": [0.0, 0.0],
           "scale": 0.4,
-          "pivot": [0.5, 0.5]
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle"
         },
         {
           "name": "Role",
@@ -1931,7 +1932,8 @@
           "atlas": "2-15spine/uimoviespine/alphaskinspine/alphaskinspinerole.atlas",
           "position": [0.0, 0.0],
           "scale": 0.4,
-          "pivot": [0.5, 0.5]
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle"
         },
         {
           "name": "Qj",
@@ -1939,7 +1941,8 @@
           "atlas": "2-15spine/uimoviespine/alphaskinspine/alphaskinspineqj.atlas",
           "position": [0.0, 0.0],
           "scale": 0.4,
-          "pivot": [0.5, 0.5]
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle"
         }
       ],
       "boneFollowers": [],
@@ -9811,24 +9814,23 @@
     },
     {
       "version": 1,
-      "source": "prefab",
+      "source": "skeleton",
       "name": "4_5_spine/v45uimain3dcardpoollifu/v45uimain3dcardpoollifu",
-      "prefab": "assets/product/ui/spine/4_5_spine/v45uimain3dcardpoollifu/v45uimain3dcardpoollifu.prefab",
-      "size": [1920, 1080],
-      "defaultAnimation": "Enable",
+      "prefab": null,
+      "size": null,
+      "defaultAnimation": null,
       "layers": [
         {
-          "name": "Hand",
+          "name": "v45uimain3dcardpoollifu",
           "skeleton": "4_5_spine/v45uimain3dcardpoollifu/v45uimain3dcardpoollifu.json",
           "atlas": "4_5_spine/v45uimain3dcardpoollifu/v45uimain3dcardpoollifu.atlas",
-          "position": [0.0, 0.0],
+          "position": null,
           "scale": 1.0,
-          "pivot": [0.5, 0.5],
-          "defaultAnimation": "Enable"
+          "pivot": [0.5, 0.5]
         }
       ],
       "boneFollowers": [],
-      "foundSize": [1920, 1080]
+      "foundSize": null
     },
     {
       "version": 1,
@@ -12454,6 +12456,106 @@
     },
     {
       "version": 1,
+      "source": "skeleton",
+      "name": "4_8_spine/v48login_adelai/v48login_adelai_bg",
+      "prefab": null,
+      "size": null,
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "v48login_adelai_bg",
+          "skeleton": "4_8_spine/v48login_adelai/v48login_adelai_bg.json",
+          "atlas": "4_8_spine/v48login_adelai/v48login_adelai_bg.atlas",
+          "position": null,
+          "scale": 1.0,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": null
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "4_8_spine/v48login_adelai/v48login_adelai_fn",
+      "prefab": null,
+      "size": null,
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "v48login_adelai_fn",
+          "skeleton": "4_8_spine/v48login_adelai/v48login_adelai_fn.json",
+          "atlas": "4_8_spine/v48login_adelai/v48login_adelai_fn.atlas",
+          "position": null,
+          "scale": 1.0,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": null
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "4_8_spine/v48login_adelai/v48login_adelai_fnb",
+      "prefab": null,
+      "size": null,
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "v48login_adelai_fnb",
+          "skeleton": "4_8_spine/v48login_adelai/v48login_adelai_fnb.json",
+          "atlas": "4_8_spine/v48login_adelai/v48login_adelai_fnb.atlas",
+          "position": null,
+          "scale": 1.0,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": null
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "4_8_spine/v48login_adelai/v48login_adelai_role",
+      "prefab": null,
+      "size": null,
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "v48login_adelai_role",
+          "skeleton": "4_8_spine/v48login_adelai/v48login_adelai_role.json",
+          "atlas": "4_8_spine/v48login_adelai/v48login_adelai_role.atlas",
+          "position": null,
+          "scale": 1.0,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": null
+    },
+    {
+      "version": 1,
+      "source": "skeleton",
+      "name": "4_8_spine/v48login_adelai/v48login_adelai_skateboard",
+      "prefab": null,
+      "size": null,
+      "defaultAnimation": null,
+      "layers": [
+        {
+          "name": "v48login_adelai_skateboard",
+          "skeleton": "4_8_spine/v48login_adelai/v48login_adelai_skateboard.json",
+          "atlas": "4_8_spine/v48login_adelai/v48login_adelai_skateboard.atlas",
+          "position": null,
+          "scale": 1.0,
+          "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": null
+    },
+    {
+      "version": 1,
       "source": "prefab",
       "name": "4_8_spine/v48tutorial_adelai/v48tutorial_adelai",
       "prefab": "assets/product/ui/spine/4_8_spine/v48tutorial_adelai/v48tutorial_adelai.prefab",
@@ -12670,6 +12772,372 @@
           "position": null,
           "scale": 1.0,
           "pivot": [0.5, 0.5]
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": null
+    },
+    {
+      "version": 1,
+      "source": "prefab",
+      "name": "4_9_spine/v49_tutorial_laiya/v49_tutorial_laiya",
+      "prefab": "assets/product/ui/spine/4_9_spine/v49_tutorial_laiya/v49_tutorial_laiya.prefab",
+      "size": [1920, 1080],
+      "defaultAnimation": "idle",
+      "layers": [
+        {
+          "name": "Bg2",
+          "skeleton": "4_9_spine/v49_tutorial_laiya/v49_tutorial_laiya_bg2.json",
+          "atlas": "4_9_spine/v49_tutorial_laiya/v49_tutorial_laiya_bg2.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.6,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle"
+        },
+        {
+          "name": "Bg1",
+          "skeleton": "4_9_spine/v49_tutorial_laiya/v49_tutorial_laiya_bg1.json",
+          "atlas": "4_9_spine/v49_tutorial_laiya/v49_tutorial_laiya_bg1.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.6,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle"
+        },
+        {
+          "name": "Role",
+          "skeleton": "4_9_spine/v49_tutorial_laiya/v49_tutorial_laiya_role.json",
+          "atlas": "4_9_spine/v49_tutorial_laiya/v49_tutorial_laiya_role.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.6,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle"
+        },
+        {
+          "name": "Fn",
+          "skeleton": "4_9_spine/v49_tutorial_laiya/v49_tutorial_laiya_fn.json",
+          "atlas": "4_9_spine/v49_tutorial_laiya/v49_tutorial_laiya_fn.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.6,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle"
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": [1920, 1080]
+    },
+    {
+      "version": 1,
+      "source": "prefab",
+      "name": "4_9_spine/v49activity_laiya/v49activity_laiya",
+      "prefab": "assets/product/ui/spine/4_9_spine/v49activity_laiya/v49activity_laiya.prefab",
+      "size": [1920, 1080],
+      "defaultAnimation": "Loop",
+      "layers": [
+        {
+          "name": "BgA",
+          "skeleton": "4_9_spine/v49activity_laiya/v49activity_laiya_bga.json",
+          "atlas": "4_9_spine/v49activity_laiya/v49activity_laiya_bga.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.6,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "Loop"
+        },
+        {
+          "name": "Bg",
+          "skeleton": "4_9_spine/v49activity_laiya/v49activity_laiya_bg.json",
+          "atlas": "4_9_spine/v49activity_laiya/v49activity_laiya_bg.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.6,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "Loop"
+        },
+        {
+          "name": "Role",
+          "skeleton": "4_9_spine/v49activity_laiya/v49activity_laiya_role.json",
+          "atlas": "4_9_spine/v49activity_laiya/v49activity_laiya_role.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.6,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "Loop"
+        },
+        {
+          "name": "Fn",
+          "skeleton": "4_9_spine/v49activity_laiya/v49activity_laiya_fn.json",
+          "atlas": "4_9_spine/v49activity_laiya/v49activity_laiya_fn.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.6,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "Loop"
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": [1920, 1080]
+    },
+    {
+      "version": 1,
+      "source": "prefab",
+      "name": "4_9_spine/v49activity_laiya/v49activity_laiyafuben",
+      "prefab": "assets/product/ui/spine/4_9_spine/v49activity_laiya/v49activity_laiyafuben.prefab",
+      "size": [2290, 1080],
+      "defaultAnimation": "Loop",
+      "layers": [
+        {
+          "name": "BgA",
+          "skeleton": "4_9_spine/v49activity_laiya/v49activity_laiya_bga.json",
+          "atlas": "4_9_spine/v49activity_laiya/v49activity_laiya_bga.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.6,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "Loop"
+        },
+        {
+          "name": "Bg",
+          "skeleton": "4_9_spine/v49activity_laiya/v49activity_laiya_bg.json",
+          "atlas": "4_9_spine/v49activity_laiya/v49activity_laiya_bg.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.6,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "Loop"
+        },
+        {
+          "name": "Role",
+          "skeleton": "4_9_spine/v49activity_laiya/v49activity_laiya_role.json",
+          "atlas": "4_9_spine/v49activity_laiya/v49activity_laiya_role.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.6,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "Loop"
+        },
+        {
+          "name": "Fn",
+          "skeleton": "4_9_spine/v49activity_laiya/v49activity_laiya_fn.json",
+          "atlas": "4_9_spine/v49activity_laiya/v49activity_laiya_fn.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.6,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "Loop"
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": [2290, 1080]
+    },
+    {
+      "version": 1,
+      "source": "prefab",
+      "name": "4_9_spine/v49login_laiya/v49login_laiya",
+      "prefab": "assets/product/ui/spine/4_9_spine/v49login_laiya/v49login_laiya.prefab",
+      "size": [1920, 1080],
+      "defaultAnimation": "idle",
+      "layers": [
+        {
+          "name": "Bg",
+          "skeleton": "4_9_spine/v49login_laiya/v49login_laiya_bg.json",
+          "atlas": "4_9_spine/v49login_laiya/v49login_laiya_bg.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.51,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle"
+        },
+        {
+          "name": "Role",
+          "skeleton": "4_9_spine/v49login_laiya/v49login_laiya_role.json",
+          "atlas": "4_9_spine/v49login_laiya/v49login_laiya_role.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.51,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle"
+        },
+        {
+          "name": "Fn",
+          "skeleton": "4_9_spine/v49login_laiya/v49login_laiya_fn.json",
+          "atlas": "4_9_spine/v49login_laiya/v49login_laiya_fn.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.51,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle"
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": [1920, 1080]
+    },
+    {
+      "version": 1,
+      "source": "prefab",
+      "name": "4_9_spine/v49ui_regression/v49ui_regression_role1",
+      "prefab": "assets/product/ui/spine/4_9_spine/v49ui_regression/v49ui_regression_role1.prefab",
+      "size": null,
+      "defaultAnimation": "Enable",
+      "layers": [
+        {
+          "name": "SkeletonGraphic (V49Ui_Regression_Role1)",
+          "skeleton": "4_9_spine/v49ui_regression/v49ui_regression_role1.json",
+          "atlas": "4_9_spine/v49ui_regression/v49ui_regression_role1.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.4,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "Enable"
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": null
+    },
+    {
+      "version": 1,
+      "source": "prefab",
+      "name": "4_9_spine/v49ui_regression/v49ui_regression_role2",
+      "prefab": "assets/product/ui/spine/4_9_spine/v49ui_regression/v49ui_regression_role2.prefab",
+      "size": null,
+      "defaultAnimation": "Enable",
+      "layers": [
+        {
+          "name": "SkeletonGraphic (V49Ui_Regression_Role2)",
+          "skeleton": "4_9_spine/v49ui_regression/v49ui_regression_role2.json",
+          "atlas": "4_9_spine/v49ui_regression/v49ui_regression_role2.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.4,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "Enable"
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": null
+    },
+    {
+      "version": 1,
+      "source": "prefab",
+      "name": "4_9_spine/v49ui_regression/v49ui_regression_role3",
+      "prefab": "assets/product/ui/spine/4_9_spine/v49ui_regression/v49ui_regression_role3.prefab",
+      "size": null,
+      "defaultAnimation": "Enable",
+      "layers": [
+        {
+          "name": "SkeletonGraphic (V49Ui_Regression_Role3)",
+          "skeleton": "4_9_spine/v49ui_regression/v49ui_regression_role3.json",
+          "atlas": "4_9_spine/v49ui_regression/v49ui_regression_role3.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.4,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "Enable"
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": null
+    },
+    {
+      "version": 1,
+      "source": "prefab",
+      "name": "4_9_spine/v49uiactivitybosssingleleia/v49uiactivitybosssingleleia",
+      "prefab": "assets/product/ui/spine/4_9_spine/v49uiactivitybosssingleleia/v49uiactivitybosssingleleia.prefab",
+      "size": null,
+      "defaultAnimation": "Start",
+      "layers": [
+        {
+          "name": "SpineGameObject(V49UiActivityBossSingleLeiaN)",
+          "skeleton": "4_9_spine/v49uiactivitybosssingleleia/v49uiactivitybosssingleleian.json",
+          "atlas": "4_9_spine/v49uiactivitybosssingleleia/v49uiactivitybosssingleleian.atlas",
+          "position": [0.0, 0.0],
+          "scale": 1.0,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "Start"
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": null
+    },
+    {
+      "version": 1,
+      "source": "prefab",
+      "name": "4_9_spine/v49uimainline_laiya/v49uimainline_laiya",
+      "prefab": "assets/product/ui/spine/4_9_spine/v49uimainline_laiya/v49uimainline_laiya.prefab",
+      "size": [1920, 1080],
+      "defaultAnimation": "idle",
+      "layers": [
+        {
+          "name": "5",
+          "skeleton": "4_9_spine/v49uimainline_laiya/v49uimainline_laiya_5.json",
+          "atlas": "4_9_spine/v49uimainline_laiya/v49uimainline_laiya_5.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.76,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle5"
+        },
+        {
+          "name": "4",
+          "skeleton": "4_9_spine/v49uimainline_laiya/v49uimainline_laiya_4.json",
+          "atlas": "4_9_spine/v49uimainline_laiya/v49uimainline_laiya_4.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.76,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle4"
+        },
+        {
+          "name": "3",
+          "skeleton": "4_9_spine/v49uimainline_laiya/v49uimainline_laiya_3.json",
+          "atlas": "4_9_spine/v49uimainline_laiya/v49uimainline_laiya_3.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.76,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle3"
+        },
+        {
+          "name": "2",
+          "skeleton": "4_9_spine/v49uimainline_laiya/v49uimainline_laiya_2.json",
+          "atlas": "4_9_spine/v49uimainline_laiya/v49uimainline_laiya_2.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.76,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle"
+        },
+        {
+          "name": "1",
+          "skeleton": "4_9_spine/v49uimainline_laiya/v49uimainline_laiya.json",
+          "atlas": "4_9_spine/v49uimainline_laiya/v49uimainline_laiya.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.76,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle"
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": [1920, 1080]
+    },
+    {
+      "version": 1,
+      "source": "prefab",
+      "name": "4_9_spine/v49uipacman2mainleia/v49uipacman2mainleia",
+      "prefab": "assets/product/ui/spine/4_9_spine/v49uipacman2mainleia/v49uipacman2mainleia.prefab",
+      "size": null,
+      "defaultAnimation": "Loop01",
+      "layers": [
+        {
+          "name": "SpineGameObject(V49UiPacMan2MainLeia)",
+          "skeleton": "4_9_spine/v49uipacman2mainleia/v49uipacman2mainleia.json",
+          "atlas": "4_9_spine/v49uipacman2mainleia/v49uipacman2mainleia.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.15,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "Loop01"
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": null
+    },
+    {
+      "version": 1,
+      "source": "prefab",
+      "name": "4_9_spine/v49uiskytowerbillleia/v49uiskytowerbillleia",
+      "prefab": "assets/product/ui/spine/4_9_spine/v49uiskytowerbillleia/v49uiskytowerbillleia.prefab",
+      "size": null,
+      "defaultAnimation": "Loop",
+      "layers": [
+        {
+          "name": "Leia",
+          "skeleton": "4_9_spine/v49uiskytowerbillleia/v49uiskytowerbillleia.json",
+          "atlas": "4_9_spine/v49uiskytowerbillleia/v49uiskytowerbillleia.atlas",
+          "position": null,
+          "scale": 1.0,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "Loop"
         }
       ],
       "boneFollowers": [],
@@ -14853,6 +15321,28 @@
     {
       "version": 1,
       "source": "prefab",
+      "name": "luxiya-skin-qingrenjie/spineluxiyaskin_cg",
+      "prefab": "assets/product/ui/spine/luxiya-skin-qingrenjie/spineluxiyaskin_cg.prefab",
+      "size": [1920, 1080],
+      "defaultAnimation": "stand",
+      "layers": [
+        {
+          "name": "SpineLuxiyaSkin_CG",
+          "skeleton": "luxiya-skin-qingrenjie/luxiya-skin-qingrenjie.json",
+          "atlas": "luxiya-skin-qingrenjie/luxiya-skin-qingrenjie.atlas",
+          "position": [0.0, 0.0],
+          "scale": 1.3,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "stand",
+          "size": [1920, 1080]
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": [1920, 1080]
+    },
+    {
+      "version": 1,
+      "source": "prefab",
       "name": "luxiya-skin-qingrenjie/spineluxiyaskin_shiwan",
       "prefab": "assets/product/ui/spine/luxiya-skin-qingrenjie/spineluxiyaskin_shiwan.prefab",
       "size": [1920, 1080],
@@ -15299,17 +15789,8 @@
       "layers": [
         {
           "name": "Bg",
-          "skeleton": "4_8_spine/v48login_adelai/v48login_adelai_bg.json",
-          "atlas": "4_8_spine/v48login_adelai/v48login_adelai_bg.atlas",
-          "position": [0.0, 0.0],
-          "scale": 0.51,
-          "pivot": [0.5, 0.5],
-          "defaultAnimation": "idle"
-        },
-        {
-          "name": "Skateboard",
-          "skeleton": "4_8_spine/v48login_adelai/v48login_adelai_skateboard.json",
-          "atlas": "4_8_spine/v48login_adelai/v48login_adelai_skateboard.atlas",
+          "skeleton": "4_9_spine/v49login_laiya/v49login_laiya_bg.json",
+          "atlas": "4_9_spine/v49login_laiya/v49login_laiya_bg.atlas",
           "position": [0.0, 0.0],
           "scale": 0.51,
           "pivot": [0.5, 0.5],
@@ -15317,17 +15798,8 @@
         },
         {
           "name": "Role",
-          "skeleton": "4_8_spine/v48login_adelai/v48login_adelai_role.json",
-          "atlas": "4_8_spine/v48login_adelai/v48login_adelai_role.atlas",
-          "position": [0.0, 0.0],
-          "scale": 0.51,
-          "pivot": [0.5, 0.5],
-          "defaultAnimation": "idle"
-        },
-        {
-          "name": "FnB",
-          "skeleton": "4_8_spine/v48login_adelai/v48login_adelai_fnb.json",
-          "atlas": "4_8_spine/v48login_adelai/v48login_adelai_fnb.atlas",
+          "skeleton": "4_9_spine/v49login_laiya/v49login_laiya_role.json",
+          "atlas": "4_9_spine/v49login_laiya/v49login_laiya_role.atlas",
           "position": [0.0, 0.0],
           "scale": 0.51,
           "pivot": [0.5, 0.5],
@@ -15335,8 +15807,8 @@
         },
         {
           "name": "Fn",
-          "skeleton": "4_8_spine/v48login_adelai/v48login_adelai_fn.json",
-          "atlas": "4_8_spine/v48login_adelai/v48login_adelai_fn.atlas",
+          "skeleton": "4_9_spine/v49login_laiya/v49login_laiya_fn.json",
+          "atlas": "4_9_spine/v49login_laiya/v49login_laiya_fn.atlas",
           "position": [0.0, 0.0],
           "scale": 0.51,
           "pivot": [0.5, 0.5],
@@ -16946,6 +17418,75 @@
           "scale": 0.51,
           "pivot": [0.5, 0.5],
           "defaultAnimation": "idle"
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": [1920, 1080]
+    },
+    {
+      "version": 1,
+      "source": "prefab",
+      "name": "uimoviecg/v49uimoivecg_tuixingxing/v49uimoivecg_tuixingxing",
+      "prefab": "assets/product/ui/spine/uimoviecg/v49uimoivecg_tuixingxing/v49uimoivecg_tuixingxing.prefab",
+      "size": [1920, 1080],
+      "defaultAnimation": "idle",
+      "layers": [
+        {
+          "name": "Bg",
+          "skeleton": "uimoviecg/v49uimoivecg_tuixingxing/v49uimoivecg_tuixingxing_bg.json",
+          "atlas": "uimoviecg/v49uimoivecg_tuixingxing/v49uimoivecg_tuixingxing_bg.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.51,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle"
+        },
+        {
+          "name": "Role",
+          "skeleton": "uimoviecg/v49uimoivecg_tuixingxing/v49uimoivecg_tuixingxing_role.json",
+          "atlas": "uimoviecg/v49uimoivecg_tuixingxing/v49uimoivecg_tuixingxing_role.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.51,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle"
+        },
+        {
+          "name": "Fn",
+          "skeleton": "uimoviecg/v49uimoivecg_tuixingxing/v49uimoivecg_tuixingxing_fn.json",
+          "atlas": "uimoviecg/v49uimoivecg_tuixingxing/v49uimoivecg_tuixingxing_fn.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.51,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle"
+        }
+      ],
+      "boneFollowers": [],
+      "foundSize": [1920, 1080]
+    },
+    {
+      "version": 1,
+      "source": "prefab",
+      "name": "uimoviedtm/v49uimoviedtm_laiya/v49uimoviedtm_laiya",
+      "prefab": "assets/product/ui/spine/uimoviedtm/v49uimoviedtm_laiya/v49uimoviedtm_laiya.prefab",
+      "size": [1920, 1080],
+      "defaultAnimation": "idle01",
+      "layers": [
+        {
+          "name": "Bg",
+          "skeleton": "uimoviedtm/v49uimoviedtm_laiya/v49uimoviedtm_laiya_bg.json",
+          "atlas": "uimoviedtm/v49uimoviedtm_laiya/v49uimoviedtm_laiya_bg.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.51,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle01"
+        },
+        {
+          "name": "Role",
+          "skeleton": "uimoviedtm/v49uimoviedtm_laiya/v49uimoviedtm_laiya_renwu.json",
+          "atlas": "uimoviedtm/v49uimoviedtm_laiya/v49uimoviedtm_laiya_renwu.atlas",
+          "position": [0.0, 0.0],
+          "scale": 0.51,
+          "pivot": [0.5, 0.5],
+          "defaultAnimation": "idle01"
         }
       ],
       "boneFollowers": [],
