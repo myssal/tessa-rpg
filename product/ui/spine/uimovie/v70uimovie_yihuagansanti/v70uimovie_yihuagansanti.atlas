@@ -1,0 +1,215 @@
+v70uimovie_yihuagansanti.webp
+size:2048,2048
+filter:Linear,Linear
+repeat:xy
+BoZi flower SPEC1
+bounds:609,1361,13,15
+offsets:1,1,15,17
+BoZi flower SPEC2
+bounds:752,1358,16,18
+offsets:1,1,18,20
+BoZi flower1
+bounds:1874,340,118,195
+BoZi flower2
+bounds:897,114,314,186
+BoZi flower3
+bounds:2,805,82,131
+CanKao
+bounds:773,302,1099,1074
+offsets:1,1,1101,1076
+DianXian1
+bounds:2,42,346,848
+rotate:90
+DianXian2
+bounds:468,72,151,269
+offsets:1,1,152,270
+rotate:90
+DianXian3
+bounds:35,27,184,193
+offsets:0,0,187,193
+DianXian4
+bounds:1985,1157,60,93
+offsets:2,3,62,100
+DianXian5
+bounds:1617,2,429,284
+offsets:0,3,429,287
+DianXian6
+bounds:533,1320,56,239
+offsets:1,0,58,240
+rotate:90
+DianXian7
+bounds:240,938,154,202
+offsets:1,1,155,204
+DianXian8
+bounds:765,99,139,229
+offsets:0,1,144,231
+rotate:90
+DianXian9
+bounds:1946,485,84,161
+offsets:0,0,85,161
+Leg1-1
+bounds:2,560,181,225
+Leg1-2
+bounds:162,593,177,364
+Leg2
+bounds:2,1034,396,283
+Leg2 ZheDang
+bounds:686,1065,85,148
+offsets:35,0,127,149
+XiongShi
+bounds:1779,123,106,230
+rotate:270
+arm1 c
+bounds:479,168,200,296
+offsets:0,2,200,298
+rotate:90
+arm1 forearm
+bounds:197,117,232,151
+offsets:1,0,233,151
+rotate:180
+arm1 little1
+bounds:709,1356,40,20
+offsets:0,1,47,25
+arm1 little2
+bounds:307,1273,27,44
+offsets:0,0,28,44
+arm1 little3
+bounds:2000,1155,46,42
+offsets:1,1,48,43
+arm1 ring1
+bounds:2007,1125,39,38
+offsets:0,0,40,38
+arm1 ring2
+bounds:694,1316,45,26
+offsets:1,1,46,28
+arm1 ring3
+bounds:723,1275,44,47
+offsets:0,0,44,48
+arm2 c
+bounds:1189,181,119,307
+rotate:90
+arm2 forearm
+bounds:572,370,171,148
+offsets:1,0,172,148
+rotate:90
+arm2 hand
+bounds:407,1170,90,76
+offsets:0,0,91,76
+arm3 c
+bounds:272,503,335,335
+offsets:0,2,335,337
+arm3 forearm
+bounds:2,324,152,405
+offsets:1,0,248,406
+rotate:90
+arm3 forearm LingJian6
+bounds:1980,1293,64,83
+arm3 forearm ZheDang
+bounds:1979,1100,26,52
+offsets:2,1,29,54
+arm4 c
+bounds:373,330,187,348
+arm4 forearm
+bounds:501,216,394,258
+rotate:180
+body
+bounds:341,781,400,562
+guang
+bounds:2,1319,529,57
+offsets:2,1,533,59
+head
+bounds:561,523,210,219
+head HuaBan1
+bounds:241,82,176,231
+offsets:0,2,176,233
+rotate:90
+head HuaBan2
+bounds:346,707,194,133
+offsets:0,0,194,135
+head HuaBan3
+bounds:1274,86,229,112
+head HuaBan4
+bounds:2,95,157,152
+head Red Guan1
+bounds:2,1238,68,35
+head Red Guan2
+bounds:463,1266,20,51
+offsets:1,1,22,53
+head Red Guan3
+bounds:1980,1250,56,41
+offsets:1,1,58,43
+head Xu1
+bounds:913,133,207,85
+head Xu2
+bounds:1854,249,146,93
+head Xu3
+bounds:2,1194,139,41
+offsets:0,1,139,42
+head Xu4
+bounds:20,1183,94,34
+huohua/huohua_00000
+bounds:187,990,89,75
+offsets:111,20,200,120
+huohua/huohua_00001
+bounds:1874,700,169,92
+offsets:31,12,200,120
+rotate:90
+huohua/huohua_00002
+bounds:1675,198,177,102
+offsets:4,4,200,120
+huohua/huohua_00003
+bounds:1498,194,175,106
+offsets:0,3,200,120
+huohua/huohua_00004
+bounds:1874,1206,170,104
+offsets:0,4,200,120
+rotate:90
+huohua/huohua_00005
+bounds:1874,1037,167,103
+offsets:0,3,200,120
+rotate:90
+huohua/huohua_00006
+bounds:1874,871,164,100
+offsets:0,3,200,120
+rotate:90
+huohua/huohua_00007
+bounds:1874,537,161,89
+offsets:0,6,200,120
+rotate:90
+huohua/huohua_00008
+bounds:77,473,160,85
+offsets:0,10,200,120
+huohua/huohua_00009
+bounds:348,1247,113,70
+offsets:0,11,200,120
+huohua/huohua_00010
+bounds:593,1362,14,14
+offsets:95,42,200,120
+huohua/huohua_00011
+bounds:577,1367,9,9
+offsets:96,44,200,120
+huohua/huohua_00012
+bounds:550,1375,1,1
+neck
+bounds:2,862,210,317
+ram1 hand
+bounds:1968,589,78,126
+ram1 index1
+bounds:1980,1204,24,44
+offsets:1,1,26,46
+ram1 index2
+bounds:2003,1055,32,40
+offsets:1,1,34,42
+ram1 ring1
+bounds:1992,1079,54,28
+offsets:1,0,57,28
+ram1 ring2
+bounds:393,1137,35,40
+offsets:1,0,36,41
+ram1 ring3
+bounds:737,1237,34,42
+offsets:0,0,34,43
+ram1 thumb1
+bounds:162,1145,27,48
+ram1 thumb2
+bounds:138,1167,23,37

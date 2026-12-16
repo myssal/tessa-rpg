@@ -1,0 +1,38 @@
+v70uimovie_gzt_duizhang.webp
+size:2048,512
+filter:Linear,Linear
+L arm_forearm
+bounds:36,196,155,661
+rotate:90
+L arm_hand
+bounds:936,2,90,174
+offsets:1,1,92,176
+rotate:90
+R arm_forearm
+bounds:2,341,162,695
+rotate:90
+R arm_hand
+bounds:157,36,124,158
+offsets:23,4,148,163
+body
+bounds:697,80,423,1274
+rotate:90
+guabao1
+bounds:2,25,153,169
+offsets:1,1,155,171
+guabao2
+bounds:1112,52,90,176
+offsets:1,1,92,178
+rotate:90
+hair1
+bounds:697,412,141,91
+offsets:5,1,147,93
+hair2
+bounds:283,61,138,136
+offsets:1,1,140,138
+head
+bounds:486,17,205,282
+offsets:1,4,207,287
+rotate:90
+zhedang
+bounds:423,66,48,144

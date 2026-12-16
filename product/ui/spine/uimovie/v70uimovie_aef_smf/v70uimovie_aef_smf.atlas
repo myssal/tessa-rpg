@@ -1,0 +1,642 @@
+v70uimovie_aef_smf.webp
+size:2048,1803
+filter:Linear,Linear
+scale:0.33
+BQ1 L  YanJiao
+bounds:717,1769,8,15
+offsets:0,0,8,16
+BQ1 L Brow
+bounds:751,1429,44,28
+BQ1 L SPEC
+bounds:587,1773,12,9
+BQ1 L YanZhe
+bounds:1287,1619,37,27
+BQ11 L YanZhe
+bounds:1287,1619,37,27
+BQ1 L down jiemao
+bounds:55,1618,31,13
+BQ1 L down lid
+bounds:1570,1283,42,29
+BQ1 L eye ball
+bounds:572,1784,18,17
+BQ1 L up jiemao1
+bounds:592,1792,10,9
+BQ11 L up jiemao1
+bounds:592,1792,10,9
+BQ1 L up jiemao2
+bounds:2,1780,7,9
+BQ11 L up jiemao2
+bounds:2,1780,7,9
+BQ1 L up jiemao3
+bounds:120,1797,6,4
+BQ11 L up jiemao3
+bounds:120,1797,6,4
+BQ1 L up jiemao4
+bounds:1261,1573,40,28
+BQ1 L up lid
+bounds:1235,1068,50,41
+BQ1 L white eye
+bounds:61,1631,36,25
+offsets:0,1,36,26
+BQ1 R Brow
+bounds:151,1700,32,8
+BQ1 R SPEC
+bounds:204,1798,5,3
+BQ1 R YanZhe
+bounds:15,1604,32,12
+BQ11 R YanZhe
+bounds:15,1604,32,12
+BQ1 R down YanJiao
+bounds:234,1790,14,11
+BQ11 R down YanJiao
+bounds:234,1790,14,11
+BQ1 R down jiemao
+bounds:1499,1732,23,16
+BQ1 R down lid
+bounds:1548,1177,38,20
+BQ1 R eye ball
+bounds:328,1757,15,14
+BQ1 R up jiemao1
+bounds:1256,1795,6,6
+BQ11 R up jiemao1
+bounds:1256,1795,6,6
+BQ1 R up jiemao2
+bounds:293,1797,6,4
+BQ11 R up jiemao2
+bounds:293,1797,6,4
+BQ1 R up jiemao3
+bounds:1267,1791,34,10
+BQ1 R up lid
+bounds:1826,1208,36,16
+BQ11 R up lid
+bounds:1826,1208,36,16
+BQ1 R white eye
+bounds:1278,1602,28,15
+BQ11 R white eye
+bounds:1278,1602,28,15
+BQ1 mouth down
+bounds:40,1788,32,13
+offsets:0,0,32,15
+BQ1 mouth l
+bounds:1574,1767,22,9
+BQ1 mouth up
+bounds:1186,1786,30,15
+offsets:0,0,30,16
+BQ11 Han
+bounds:212,1791,5,10
+BQ11 L  YanJiao
+bounds:1370,1749,8,16
+BQ11 L Brow
+bounds:729,1734,43,21
+BQ11 L Brow shadow
+bounds:1550,1593,28,17
+BQ11 L SPEC
+bounds:1505,1793,11,8
+BQ11 L down jiemao
+bounds:870,1232,32,16
+BQ11 L down lid
+bounds:904,1236,42,29
+BQ11 L eye ball
+bounds:1406,1788,15,13
+BQ11 L up jiemao4
+bounds:877,1079,40,28
+BQ11 L up lid
+bounds:1597,1314,50,41
+BQ11 L white eye
+bounds:452,1086,36,26
+BQ11 R Brow
+bounds:1972,1786,30,15
+BQ11 R SPEC
+bounds:30,1798,3,3
+BQ11 R down jiemao
+bounds:2,1213,24,16
+BQ11 R down lid
+bounds:919,1087,38,20
+BQ11 R eye ball
+bounds:2,1766,12,11
+BQ11 R up jiemao3
+bounds:72,1386,34,11
+BQ13 R JieMao
+bounds:1957,1570,32,14
+BQ13 R JieMao1
+bounds:558,1796,10,5
+BQ13 R JieMao2
+bounds:111,1797,7,4
+BQ13 R YanZhe
+bounds:1495,1722,23,15
+BQ13 R eye lid
+bounds:1937,1775,34,26
+offsets:0,0,35,26
+BQ3 L Brow
+bounds:318,1773,44,28
+BQ3 L eye
+bounds:727,1757,57,44
+BQ3 R Brow
+bounds:8,1686,32,8
+BQ3 R eye
+bounds:68,1399,39,39
+BQ7 L  YanJiao
+bounds:1512,1750,8,16
+BQ7 L Brow
+bounds:762,1444,42,31
+BQ7 L YanZhe
+bounds:2008,1774,37,27
+BQ7 L down jiemao
+bounds:1587,1446,31,13
+BQ7 L down lid
+bounds:1142,1772,42,29
+BQ7 L eye ball
+bounds:1121,1785,18,16
+BQ7 L up jiemao1
+bounds:669,1792,10,9
+BQ7 L up jiemao2
+bounds:717,1792,7,9
+BQ7 L up jiemao3
+bounds:708,1797,6,4
+BQ7 L up jiemao4
+bounds:835,1079,40,28
+BQ7 L up lid
+bounds:2,1442,50,41
+BQ7 L white eye
+bounds:786,1775,36,26
+BQ7 R Brow
+bounds:34,1768,33,6
+rotate:90
+BQ7 R down YanJiao
+bounds:301,1790,14,11
+BQ7 R down jiemao
+bounds:2022,1271,23,16
+BQ7 R down lid
+bounds:1481,1096,38,20
+BQ7 R up jiemao1
+bounds:103,1795,6,6
+BQ7 R up jiemao2
+bounds:659,1797,6,4
+BQ7 R white eye
+bounds:1864,1266,28,15
+BQ7R YanZhe
+bounds:364,1789,32,12
+BQ7R eye ball
+bounds:1579,1775,15,13
+BQ7R up jiemao3
+bounds:1555,1167,34,10
+BQ7R up lid
+bounds:101,1301,36,16
+Black YiLing1
+bounds:1742,1359,56,90
+Black YiLing2
+bounds:1309,35,120,87
+Black YiLing3
+bounds:1842,1114,118,64
+Black YiLing4
+bounds:1159,1740,27,31
+Clothes1
+bounds:557,56,171,122
+Clothes10
+bounds:711,344,276,345
+Clothes10  Blood
+bounds:968,351,276,345
+rotate:90
+Clothes10 ZheDang
+bounds:1713,633,66,99
+offsets:0,0,66,100
+Clothes2-1
+bounds:1346,1034,42,43
+Clothes2-2
+bounds:2,1123,38,36
+Clothes3
+bounds:1823,91,193,144
+Clothes4
+bounds:1859,1168,187,158
+Clothes4  Blood
+bounds:2,216,187,158
+Clothes6
+bounds:217,48,201,146
+Clothes7
+bounds:936,246,222,256
+rotate:90
+Clothes7  Blood
+bounds:467,678,222,256
+rotate:180
+Clothes8
+bounds:1248,612,300,283
+Clothes8  Blood
+bounds:265,578,300,283
+Clothes8 ZD
+bounds:250,948,122,82
+Clothes9
+bounds:1587,1538,350,263
+Dao1
+bounds:141,954,98,94
+Dao2
+bounds:1611,1083,72,47
+Dao3
+bounds:994,691,112,174
+ErShi
+bounds:2,332,58,89
+FaQuan
+bounds:1991,1557,55,46
+FaZan
+bounds:1393,1032,87,34
+HuLu SiDai1
+bounds:1757,12,173,133
+HuLu SiDai2
+bounds:1773,409,73,131
+offsets:1,0,74,131
+HuLu1
+bounds:1569,1105,145,201
+offsets:0,4,150,205
+HuLu1  Blood
+bounds:1687,321,145,201
+offsets:0,4,150,205
+HuLu2
+bounds:824,1775,13,23
+Jiao1
+bounds:1095,1631,66,170
+Jiao1 Blood
+bounds:1569,15,66,170
+Jiao2
+bounds:1650,381,47,101
+Kou  Blood
+bounds:2010,1289,32,26
+Kou
+bounds:2010,1289,32,26
+KouZi1
+bounds:240,1255,53,31
+KouZi2
+bounds:841,1699,44,38
+offsets:11,0,57,44
+L arm Blood
+bounds:382,965,126,184
+rotate:90
+L arm DaiZi
+bounds:1139,1402,61,117
+offsets:0,7,61,124
+L arm DaiZi Blood
+bounds:727,825,61,117
+offsets:0,7,61,124
+L arm c
+bounds:38,1675,126,184
+rotate:90
+L arm xiuzi
+bounds:1781,708,251,265
+offsets:0,9,251,274
+rotate:90
+L arm xiuzi Blood
+bounds:792,294,251,265
+offsets:0,9,251,274
+rotate:90
+L forearm
+bounds:1370,180,213,173
+rotate:180
+L forearm Blood
+bounds:1112,132,213,173
+L hand
+bounds:222,1715,110,86
+L index1
+bounds:2,1490,34,20
+L index1 Blood
+bounds:1112,1318,34,20
+L index2
+bounds:1201,1482,28,18
+L index2 Blood
+bounds:1793,1463,28,18
+L index3
+bounds:1137,1124,53,39
+L little1
+bounds:1649,1311,23,28
+L little1 Blood
+bounds:1984,1303,23,28
+L little2
+bounds:1197,1505,24,21
+offsets:0,0,25,21
+L little2 Blood
+bounds:90,1321,24,21
+offsets:0,0,25,21
+L little3
+bounds:2025,1523,19,32
+L middle1
+bounds:1898,1575,40,28
+L middle1 Blood
+bounds:1715,1420,40,28
+L middle2
+bounds:1625,1640,36,29
+L middle2 Blood
+bounds:901,1603,36,29
+L ring1
+bounds:685,1775,37,26
+L ring1 Blood
+bounds:54,1441,37,26
+L ring2
+bounds:1651,1612,27,27
+L ring2 Blood
+bounds:1130,1290,27,27
+L thumb1
+bounds:232,1697,31,20
+L thumb2
+bounds:859,1519,32,26
+offsets:0,0,36,26
+L thumb3
+bounds:893,1523,62,44
+LingShi
+bounds:1917,28,119,94
+LingShi shadow
+bounds:1382,1056,96,47
+R JianJia1
+bounds:1298,353,67,101
+R JianJia2
+bounds:1964,1133,58,42
+R JianJia3
+bounds:825,641,65,130
+offsets:0,0,66,130
+R arm c
+bounds:150,365,130,278
+rotate:90
+R forearm
+bounds:1156,183,164,316
+rotate:90
+R hand
+bounds:2,1611,73,72
+offsets:0,3,76,75
+R index
+bounds:1512,1767,34,34
+R little
+bounds:1932,1747,25,26
+R middle
+bounds:1926,1721,18,24
+R ring
+bounds:108,1386,36,25
+R thumb1
+bounds:218,1781,19,20
+R thumb2
+bounds:911,1569,29,31
+R thumb3
+bounds:1548,1611,53,46
+ShengZi1
+bounds:248,190,152,88
+ShengZi2
+bounds:569,1044,88,32
+ShengZi3
+bounds:255,524,162,53
+ShengZi4
+bounds:1421,1068,212,97
+ShengZi4 shadow
+bounds:722,1056,110,51
+ShengZi5
+bounds:77,1667,106,32
+offsets:0,1,106,33
+ShengZi5 shadow
+bounds:105,1784,55,17
+TouSha1
+bounds:753,88,195,123
+offsets:0,0,195,124
+TouSha2
+bounds:1114,1139,91,168
+offsets:0,0,106,174
+TouSha2 Zhu
+bounds:1554,1659,18,27
+TouSha3
+bounds:1273,982,819,323
+rotate:90
+TouSha4
+bounds:1115,1134,667,395
+rotate:270
+TouSha5
+bounds:77,1286,165,97
+offsets:0,2,165,99
+TouSha6
+bounds:2,1077,907,724
+XiongShi
+bounds:668,449,63,96
+XiongShi  Blood
+bounds:1612,246,63,96
+YY head
+bounds:657,205,127,165
+YY nose
+bounds:1820,1496,36,43
+YiLing
+bounds:1323,21,184,221
+offsets:0,3,184,226
+rotate:90
+YiLing Blood
+bounds:965,20,184,221
+offsets:0,3,184,226
+rotate:180
+badao--blood2
+bounds:34,110,82,116
+badao--blood3
+bounds:1156,966,114,105
+offsets:0,6,114,111
+badao--blood7
+bounds:1834,293,211,312
+offsets:0,4,211,316
+badao--blood9
+bounds:380,175,131,201
+offsets:3,143,154,344
+rotate:90
+badao-hand1
+bounds:1953,933,84,106
+offsets:0,3,84,116
+badao-hand2
+bounds:1828,1081,45,30
+offsets:0,31,64,121
+badao-hand3
+bounds:184,1693,56,40
+offsets:0,39,64,121
+badao-hand4
+bounds:42,1759,61,42
+offsets:0,56,65,121
+badao-hand5
+bounds:786,1731,54,35
+offsets:0,80,63,121
+badao-hand6
+bounds:1134,1611,17,36
+offsets:0,2,20,38
+badao1
+bounds:2,497,89,111
+offsets:0,0,95,113
+badao10
+bounds:2,575,253,863
+badao10-2
+bounds:176,837,281,1119
+offsets:0,4,281,1123
+rotate:90
+badao10-3
+bounds:936,867,280,1110
+offsets:0,4,280,1114
+rotate:270
+badao2
+bounds:45,626,83,117
+badao3
+bounds:1713,1434,115,105
+offsets:0,6,115,111
+badao4
+bounds:1294,1716,82,85
+offsets:0,0,82,87
+badao5
+bounds:1308,539,59,82
+offsets:0,0,60,84
+badao6
+bounds:948,106,177,174
+offsets:125,10,307,354
+rotate:270
+badao7
+bounds:1136,1488,212,313
+offsets:0,4,212,317
+badao8
+bounds:1700,1525,22,36
+offsets:0,1,22,37
+badao9
+bounds:1914,1582,131,202
+offsets:3,143,155,345
+body
+bounds:1779,1284,266,289
+body  Blood
+bounds:722,1229,266,289
+clothes11
+bounds:123,1032,264,326
+rotate:90
+clothes11  Blood
+bounds:1078,614,264,326
+rotate:270
+eye Blood
+bounds:1570,1461,37,60
+offsets:1,0,38,77
+eye ball Fire c
+bounds:595,1741,132,60
+eye ball GuangHuan
+bounds:1113,1794,6,7
+hair shadow1
+bounds:1597,1358,55,90
+hair shadow1 - B
+bounds:948,1231,55,90
+hair shadow2
+bounds:2007,1317,39,60
+offsets:0,0,40,60
+hair shadow2 - B
+bounds:1824,1223,39,60
+offsets:0,0,40,60
+hair shadow3
+bounds:1672,1565,31,45
+hair shadow3 - B
+bounds:1792,1256,31,45
+hair1
+bounds:700,1272,22,83
+hair10
+bounds:2,5,86,152
+hair11
+bounds:1966,268,80,165
+hair12
+bounds:1124,1383,33,107
+offsets:0,0,34,107
+hair13
+bounds:168,1126,34,48
+hair14
+bounds:619,777,78,88
+offsets:0,2,79,90
+hair14 Blood
+bounds:252,720,78,88
+offsets:0,2,79,90
+hair15
+bounds:1637,41,196,133
+hair16
+bounds:1576,905,117,241
+rotate:90
+hair16 Blood
+bounds:761,1109,117,241
+rotate:90
+hair19
+bounds:602,247,44,169
+offsets:0,0,46,173
+hair2
+bounds:137,1172,32,49
+hair20
+bounds:2,1690,24,111
+hair21
+bounds:2008,1600,37,114
+hair22
+bounds:836,175,157,132
+hair23
+bounds:820,56,160,76
+hair24
+bounds:1637,2,243,139
+hair25
+bounds:2,280,530,207
+rotate:180
+hair26
+bounds:185,144,340,149
+rotate:180
+hair27
+bounds:891,453,511,406
+offsets:0,0,511,407
+hair28
+bounds:1016,923,64,173
+rotate:90
+hair29
+bounds:176,16,116,398
+offsets:0,0,117,399
+rotate:270
+hair3
+bounds:1563,1649,62,118
+hair3 Blood
+bounds:1983,108,62,118
+hair30
+bounds:567,526,522,550
+rotate:270
+hair31
+bounds:1404,450,593,544
+rotate:270
+hair32
+bounds:1586,454,329,459
+rotate:90
+hair33
+bounds:2,291,621,447
+hair34
+bounds:186,335,523,494
+rotate:180
+hair35
+bounds:562,15,308,286
+rotate:180
+hair36
+bounds:1496,146,345,273
+rotate:180
+hair37
+bounds:1342,227,237,678
+rotate:270
+hair38
+bounds:801,1109,339,692
+hair39
+bounds:1558,1084,284,562
+hair4
+bounds:15,1697,22,104
+hair40
+bounds:68,23,158,205
+hair5
+bounds:1380,564,104,68
+hair6
+bounds:1130,54,182,107
+hair7
+bounds:1502,63,47,131
+hair7 Blood
+bounds:1597,1057,47,131
+rotate:90
+hair8
+bounds:1820,477,44,101
+offsets:0,0,44,104
+hair9
+bounds:209,54,92,124
+head
+bounds:1495,760,127,165
+head Blood
+bounds:2,742,127,165
+kouqiang
+bounds:334,1749,18,11
+neck
+bounds:2,913,97,124
+offsets:0,1,97,125
+nose
+bounds:1368,1758,36,43
+shangya
+bounds:398,1791,22,10
+xiaya
+bounds:1423,1790,17,11

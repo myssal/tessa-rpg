@@ -1,0 +1,187 @@
+v70uimovie_kezhanlaoren.webp
+size:1024,2048
+filter:Linear,Linear
+scale:0.5
+L arm
+bounds:2,794,142,304
+L buding
+bounds:970,1844,42,158
+L forearm
+bounds:694,550,185,98
+L hand
+bounds:515,1578,87,82
+L xiu
+bounds:136,806,207,184
+L_SPEC
+bounds:117,1999,7,3
+L_down lid
+bounds:139,1664,46,17
+L_eye ball
+bounds:74,1991,13,11
+L_mei
+bounds:976,1607,46,20
+offsets:0,0,46,23
+L_up lid
+bounds:534,1994,27,8
+L_up lid2
+bounds:986,1726,33,12
+L_up lid3
+bounds:65,1831,47,26
+L_white eye
+bounds:868,1989,27,13
+R arm
+bounds:345,697,118,265
+R buding
+bounds:711,1854,42,148
+R forearm
+bounds:4,1677,170,97
+R hand
+bounds:908,1956,59,46
+R xiu
+bounds:782,906,240,184
+R_SPEC
+bounds:108,1998,7,4
+R_down lid
+bounds:983,1695,39,23
+R_eye ball
+bounds:150,1991,12,11
+R_mei
+bounds:36,1750,44,19
+R_up lid
+bounds:565,1993,29,9
+R_up lid2
+bounds:68,1821,36,14
+R_up lid3
+bounds:584,1639,44,23
+R_white eye
+bounds:935,1942,27,13
+body
+bounds:120,1661,341,590
+rotate:90
+buding
+bounds:44,1787,70,30
+cao
+bounds:2,943,305,571
+rotate:90
+cao2
+bounds:401,997,305,621
+rotate:270
+hair11
+bounds:98,1872,20,130
+hair2
+bounds:135,1883,59,119
+hair21
+bounds:877,1319,89,117
+hair31
+bounds:112,1914,21,88
+hair41
+bounds:82,1854,18,148
+rotate:180
+hair61
+bounds:191,1894,18,71
+hair71
+bounds:601,1531,98,142
+head2
+bounds:73,670,147,176
+offsets:9,0,156,176
+houfa
+bounds:940,1031,82,116
+houfa2
+bounds:760,596,147,172
+houfa3
+bounds:937,602,78,179
+offsets:0,9,92,188
+houfa4
+bounds:989,1783,32,59
+houyibai
+bounds:2,1392,272,602
+rotate:270
+houyibai2
+bounds:701,1435,286,567
+rotate:180
+hudiejie1
+bounds:196,1967,29,35
+hudiejie2
+bounds:947,1362,75,94
+hudiejie3
+bounds:755,1909,42,93
+hudiejie4
+bounds:2,1733,43,269
+huru2
+bounds:465,799,110,143
+huzi
+bounds:24,1393,79,47
+huzi2
+bounds:622,607,97,296
+index1
+bounds:925,1336,89,60
+little1
+bounds:652,1546,68,38
+mao
+bounds:86,1092,485,147
+offsets:9,0,494,147
+maobuding
+bounds:2,1250,481,140
+offsets:1,0,482,140
+middle1
+bounds:436,1393,98,49
+mouth1
+bounds:134,1934,68,15
+rotate:90
+mouth2
+bounds:38,1769,60,16
+offsets:3,0,67,16
+mouth3
+bounds:66,1953,49,6
+rotate:90
+mouth4
+bounds:668,1667,39,14
+mouth5
+bounds:634,1984,48,18
+mouth_yezi
+bounds:61,1651,93,56
+nose
+bounds:712,1790,35,62
+ring1
+bounds:162,1669,92,45
+sheng
+bounds:696,758,294,177
+sheng1
+bounds:678,1157,71,82
+sheng2
+bounds:140,306,221,488
+sheng3
+bounds:208,394,104,384
+sheng4
+bounds:46,1819,41,183
+sheng5
+bounds:162,1878,28,53
+sheng6
+bounds:963,1487,59,89
+ye
+bounds:525,1132,116,107
+ye mao1
+bounds:176,1709,52,40
+offsets:1,0,53,40
+ye mao2
+bounds:982,1642,33,55
+ye mao3
+bounds:67,1871,20,60
+ye mao4
+bounds:999,1740,23,48
+ye mao5
+bounds:2,1645,57,38
+ye2
+bounds:2,1427,85,141
+ye7
+bounds:457,1614,60,46
+ye_2
+bounds:624,1174,96,65
+yibai
+bounds:511,1242,382,289
+rotate:180
+zhedang
+bounds:395,572,152,225
+zhugan
+bounds:99,2,690,1071
+rotate:180

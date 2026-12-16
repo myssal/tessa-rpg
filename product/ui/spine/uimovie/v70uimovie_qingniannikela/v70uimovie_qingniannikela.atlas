@@ -1,0 +1,132 @@
+v70uimovie_qingniannikela.webp
+size:2048,1678
+filter:Linear,Linear
+BQ1 L Brow
+bounds:1944,957,101,34
+BQ1 L SPEC
+bounds:93,1665,22,11
+BQ1 L YanZhe
+bounds:1965,1034,81,30
+BQ1 L down lid
+bounds:1954,1143,90,42
+offsets:0,0,96,46
+BQ1 L eye ball
+bounds:1406,1610,37,32
+BQ1 L up jiemao
+bounds:1957,1046,77,22
+offsets:2,0,91,36
+BQ1 L up lid
+bounds:1628,1015,108,43
+offsets:0,0,108,46
+BQ1 L white eye
+bounds:32,1640,66,36
+BQ1 R Brow
+bounds:1634,811,141,55
+BQ1 R SPEC
+bounds:1118,1653,62,23
+offsets:0,0,65,23
+BQ1 R down lid
+bounds:1914,875,132,73
+offsets:0,0,133,74
+BQ1 R eye ball
+bounds:861,1643,39,33
+BQ1 R up jiemao
+bounds:1142,899,95,41
+offsets:0,1,95,42
+BQ1 R up lid
+bounds:1169,898,154,82
+offsets:2,0,156,82
+BQ1 R white eye
+bounds:1185,1628,109,48
+offsets:0,0,112,48
+BQ2 Shang
+bounds:1485,815,273,191
+BQ4 XueGuan
+bounds:1295,1625,44,51
+Bag1
+bounds:1817,169,173,283
+Bag2
+bounds:717,1409,81,267
+Ear
+bounds:800,1543,59,133
+offsets:0,0,59,134
+L arm c
+bounds:1702,895,253,781
+L forearm
+bounds:1533,162,282,330
+R arm
+bounds:1321,788,391,888
+rotate:180
+R forearm
+bounds:2,123,607,561
+body
+bounds:2,572,938,1104
+body2
+bounds:942,494,741,292
+clothes1
+bounds:844,1022,654,498
+rotate:270
+clothes2
+bounds:579,135,381,535
+rotate:270
+hair1
+bounds:1620,1593,64,83
+hair10
+bounds:739,556,201,159
+hair11
+bounds:1181,829,119,68
+hair12
+bounds:924,7,224,228
+hair13
+bounds:1619,1050,113,144
+hair14
+bounds:2,66,308,345
+hair15
+bounds:1857,1565,154,111
+hair16
+bounds:1970,1187,61,188
+hair17
+bounds:1344,1454,59,222
+hair18
+bounds:2,1539,28,137
+hair19
+bounds:762,1309,84,135
+hair2
+bounds:1914,1375,124,176
+hair3
+bounds:1134,2,232,209
+hair4
+bounds:596,30,240,166
+offsets:0,5,240,171
+hair5
+bounds:2013,1616,26,60
+hair6
+bounds:1009,823,212,325
+rotate:90
+hair7
+bounds:1957,1063,75,80
+hair8
+bounds:1822,38,224,218
+hair9
+bounds:1563,49,257,191
+head
+bounds:1714,454,332,447
+mouth
+bounds:914,972,156,50
+mouth2
+bounds:905,922,107,57
+mouth3
+bounds:612,1651,81,25
+mouth4
+bounds:1235,955,92,33
+offsets:0,32,92,65
+mouth5
+bounds:1371,1643,63,33
+mouth6
+bounds:1585,1640,82,36
+neck
+bounds:1114,161,331,420
+rotate:90
+nose
+bounds:1946,1416,100,167
+offsets:0,0,101,167

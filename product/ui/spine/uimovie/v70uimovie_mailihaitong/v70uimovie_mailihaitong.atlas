@@ -1,0 +1,245 @@
+v70uimovie_mailihaitong.webp
+size:2048,2048
+filter:Linear,Linear
+repeat:xy
+scale:0.75
+2-1
+bounds:1856,888,161,357
+offsets:12,0,173,357
+2-2
+bounds:1484,466,153,332
+offsets:25,0,178,335
+2-3
+bounds:1359,305,148,325
+rotate:90
+Hat
+bounds:1639,438,407,374
+SPEC_L
+bounds:396,1237,8,8
+SPEC_R
+bounds:64,1237,9,8
+basket
+bounds:103,733,512,714
+rotate:270
+basket_2
+bounds:14,296,465,233
+down body
+bounds:732,726,553,519
+down lid_L
+bounds:1282,519,64,51
+offsets:0,0,69,51
+down lid_R
+bounds:417,697,72,42
+ear L
+bounds:558,288,50,80
+ear R
+bounds:1637,219,53,71
+offsets:0,1,53,72
+eye ball_L
+bounds:2012,916,34,42
+eye ball_R
+bounds:339,1173,40,42
+eyebrow_L
+bounds:47,1173,72,13
+rotate:90
+eyebrow_R
+bounds:202,1137,92,25
+eyelashes 1_L
+bounds:349,707,67,29
+offsets:6,0,73,29
+eyelashes 1_R
+bounds:539,1220,76,25
+offsets:0,0,77,25
+eyelashes 2_L
+bounds:2,692,54,44
+offsets:0,0,63,44
+eyelashes 2_R
+bounds:290,700,64,34
+face
+bounds:933,489,247,313
+offsets:0,2,247,315
+rotate:90
+hair
+bounds:347,36,160,129
+rotate:180
+hair10
+bounds:2,193,142,218
+rotate:90
+hair11
+bounds:776,74,128,263
+offsets:1,0,130,263
+rotate:90
+hair12
+bounds:390,183,205,248
+offsets:5,0,210,248
+hair13
+bounds:1757,215,179,289
+offsets:0,0,179,294
+rotate:270
+hair14
+bounds:1931,881,50,32
+hair15
+bounds:1736,816,119,78
+hair16
+bounds:90,89,159,203
+hair17
+bounds:360,82,185,231
+rotate:90
+hair18
+bounds:1825,27,221,173
+hair2
+bounds:167,69,104,186
+offsets:0,0,107,186
+rotate:90
+hair20
+bounds:1871,1207,20,38
+hair21
+bounds:1297,1071,99,123
+hair22
+bounds:1860,815,164,57
+hair23
+bounds:1166,2,240,136
+hair24
+bounds:940,116,225,176
+hair25
+bounds:1406,48,179,115
+hair26
+bounds:1206,653,34,79
+hair27
+bounds:271,1167,139,78
+hair28
+bounds:587,475,284,344
+rotate:90
+hair29
+bounds:1894,1223,34,22
+hair3
+bounds:1217,534,78,187
+hair4
+bounds:558,116,127,148
+rotate:90
+hair5
+bounds:552,68,153,222
+rotate:270
+hair6
+bounds:1851,837,93,191
+rotate:90
+hair7
+bounds:1189,151,198,268
+rotate:90
+hair8
+bounds:1621,47,59,170
+rotate:90
+hair8_2
+bounds:2004,46,41,119
+hair9
+bounds:1148,82,126,257
+rotate:90
+hair_yinyin
+bounds:1458,174,176,143
+index
+bounds:89,758,59,84
+index_L
+bounds:2,734,86,56
+jingti
+bounds:1685,292,206,144
+offsets:3,0,211,144
+little
+bounds:740,1005,31,44
+little arm_L
+bounds:477,497,136,173
+little arm_R
+bounds:831,184,107,154
+little_L
+bounds:1464,1205,58,40
+offsets:1,0,59,40
+lizi
+bounds:1277,1088,110,157
+offsets:0,9,154,166
+lizi2
+bounds:412,1200,67,45
+lizi3
+bounds:117,1152,152,93
+lizi4
+bounds:251,175,107,138
+middle
+bounds:447,531,71,64
+middle_L
+bounds:1389,1195,74,50
+mouth1
+bounds:1524,1231,38,14
+offsets:0,2,38,16
+mouth2
+bounds:1777,1234,38,11
+mouth3
+bounds:57,1221,24,5
+rotate:90
+mouth4
+bounds:1285,1235,29,10
+mouth5
+bounds:271,1230,32,15
+nose
+bounds:2016,1211,29,34
+offsets:0,1,29,35
+palm
+bounds:2,475,87,121
+palm_L
+bounds:89,453,52,125
+ring
+bounds:716,1050,40,58
+offsets:0,0,40,63
+ring_L
+bounds:113,1099,69,51
+offsets:0,1,69,52
+rope L-1
+bounds:1591,97,176,455
+rotate:270
+rope L-2
+bounds:1262,898,47,28
+rope L-3
+bounds:1205,886,60,56
+rope R-1
+bounds:1328,137,121,425
+rotate:270
+rope R-2
+bounds:2,91,71,113
+thumb
+bounds:686,1109,53,136
+offsets:9,0,62,137
+thumb-1_L
+bounds:2017,1171,23,38
+thumb-2
+bounds:492,661,94,83
+up body
+bounds:1238,795,450,621
+rotate:90
+up lid 1_L
+bounds:863,709,69,35
+offsets:1,0,70,35
+up lid 1_R
+bounds:546,719,82,29
+offsets:0,0,83,32
+waist rope
+bounds:2,779,113,466
+waist rope_yinying
+bounds:430,342,131,400
+rotate:90
+weixiao
+bounds:832,340,224,148
+white eye_L
+bounds:1820,1204,56,41
+white eye_R
+bounds:481,1204,62,41
+youxiu1-1
+bounds:2,481,263,481
+rotate:90
+youxiu1-2
+bounds:1075,317,203,304
+rotate:90
+zuodabi
+bounds:1188,468,299,423
+zuoxiu1-1
+bounds:597,198,149,232
+rotate:90
+zuoxiu1-2
+bounds:987,212,163,230
+rotate:90

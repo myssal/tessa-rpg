@@ -1,0 +1,11 @@
+v70autowindow_luxiya_nimian_fn.webp
+size:2048,512
+filter:Linear,Linear
+scale:0.5
+Effect_light_F1
+bounds:1267,66,228,352
+offsets:0,0,228,397
+Effect_light_F5
+bounds:2,2,416,1263
+offsets:1,2,418,1266
+rotate:90

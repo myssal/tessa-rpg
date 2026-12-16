@@ -1,0 +1,438 @@
+v70uimovie_zongniannikela.webp
+size:2048,1890
+filter:Linear,Linear
+scale:0.5
+L_index_1
+bounds:2008,1347,38,49
+L_index_2
+bounds:1073,1007,51,47
+L_index_3
+bounds:519,844,50,62
+L_little_1
+bounds:886,1818,38,33
+L_little_2
+bounds:592,1513,39,39
+L_little_3
+bounds:1367,1854,38,34
+L_mid_1
+bounds:1506,1224,52,42
+offsets:0,0,52,43
+L_mid_2
+bounds:735,935,53,43
+L_mid_3
+bounds:1553,1122,54,58
+L_palm
+bounds:160,1472,148,132
+offsets:26,0,174,132
+L_ring_1
+bounds:774,1861,44,27
+offsets:0,0,45,27
+L_ring_2
+bounds:255,1856,45,32
+L_ring_3
+bounds:641,1850,47,38
+offsets:0,0,47,39
+L_thumb_1
+bounds:902,1852,64,36
+L_thumb_2
+bounds:484,1485,106,69
+TSL_arm
+bounds:1193,863,434,160
+offsets:0,50,434,210
+TSL_forearm
+bounds:254,1039,438,231
+offsets:0,0,440,231
+rotate:180
+back hair
+bounds:554,511,256,297
+rotate:270
+bodya
+bounds:1172,1023,288,499
+offsets:146,86,508,585
+rotate:270
+bodyb
+bounds:1178,1253,595,635
+dayi d
+bounds:584,148,260,118
+offsets:0,0,338,118
+dayi d2
+bounds:494,1273,260,118
+offsets:0,0,338,118
+dayi10
+bounds:667,1609,236,279
+offsets:842,845,1101,1124
+rotate:180
+dayi1a
+bounds:2,18,93,208
+dayi1b
+bounds:389,274,238,411
+rotate:270
+dayi2a
+bounds:1952,1806,30,43
+dayi2b
+bounds:93,986,153,157
+dayi3a
+bounds:1120,640,195,104
+dayi3b
+bounds:1475,318,50,167
+dayi3c
+bounds:1223,274,221,259
+rotate:90
+dayi4
+bounds:1110,2,301,337
+offsets:0,0,302,348
+rotate:270
+dayi5a
+bounds:1663,870,292,382
+offsets:45,0,469,511
+rotate:90
+dayi5a2
+bounds:1618,898,60,143
+dayi5b
+bounds:59,1144,744,1158
+rotate:90
+dayi6a
+bounds:1864,189,182,235
+dayi6b
+bounds:1309,60,148,159
+offsets:2,0,150,159
+dayi6c
+bounds:385,1228,107,90
+dayi7
+bounds:1745,1322,158,88
+offsets:0,7,158,95
+dayi8
+bounds:1218,1680,117,208
+dayi9
+bounds:1448,132,181,464
+rotate:90
+ear
+bounds:1218,1593,47,86
+offsets:0,10,49,96
+forearm a
+bounds:579,1330,66,49
+offsets:8,0,74,50
+forearm b
+bounds:1965,479,81,142
+hair1_1
+bounds:986,402,236,137
+hair1_2
+bounds:1411,117,174,121
+hair1_3
+bounds:1879,623,165,92
+offsets:0,1,165,93
+hair1_4
+bounds:142,1648,71,132
+handa
+bounds:1102,1378,75,103
+offsets:51,53,176,202
+handb
+bounds:861,100,104,152
+offsets:0,0,104,164
+index1
+bounds:143,1752,35,51
+offsets:0,1,35,52
+index2
+bounds:675,1237,35,54
+offsets:0,1,35,55
+index3
+bounds:2,1159,39,97
+offsets:0,1,39,98
+l arm_2
+bounds:1554,1112,256,492
+offsets:0,4,256,508
+rotate:90
+l arm_DS
+bounds:236,869,192,453
+offsets:29,13,221,482
+rotate:90
+l ball
+bounds:1405,1871,19,17
+l brow
+bounds:1005,1047,96,38
+l down lid
+bounds:1549,1016,67,42
+offsets:2,2,69,46
+l forearm2_2
+bounds:151,69,99,118
+offsets:0,0,99,119
+l forearm2_2a
+bounds:1101,1008,116,147
+l forearm_DS
+bounds:53,578,172,434
+offsets:3,0,175,436
+rotate:90
+l head
+bounds:1624,317,169,267
+offsets:0,11,176,278
+rotate:90
+l lid
+bounds:763,1378,72,27
+offsets:0,0,72,28
+l spec
+bounds:128,1884,5,4
+l white
+bounds:207,1459,40,16
+l xiuzi1_2
+bounds:1647,445,284,317
+offsets:0,0,311,320
+rotate:270
+l xiuzi1a_2
+bounds:338,1877,29,11
+l xiuzi2_2
+bounds:1149,204,120,119
+l xiuzi3_2
+bounds:1674,1027,100,84
+l xiuzi_2
+bounds:2,1012,129,130
+leg
+bounds:872,541,252,225
+offsets:8,0,260,234
+rotate:180
+leg2
+bounds:2,750,255,241
+rotate:270
+lingzi d
+bounds:196,1852,57,36
+lingzi1_2a
+bounds:181,1478,38,31
+lingzi1_2b
+bounds:1577,197,243,435
+offsets:0,4,250,439
+rotate:90
+lingzi1a
+bounds:1625,4,198,167
+lingzi1b
+bounds:40,216,237,427
+rotate:270
+lingzi2a
+bounds:1586,45,87,134
+offsets:1,124,185,300
+lingzi2b
+bounds:801,307,244,379
+rotate:270
+lingzi3a
+bounds:67,1317,39,56
+offsets:0,7,39,80
+lingzi3b
+bounds:55,1371,150,199
+lingzi4
+bounds:2,622,55,128
+lingzi5
+bounds:83,63,92,209
+offsets:2,0,94,209
+lingzi6
+bounds:1048,1415,53,41
+lingzi7
+bounds:240,1025,31,48
+lingzi8
+bounds:1921,1122,55,65
+offsets:0,0,55,71
+lingzi9
+bounds:689,938,44,84
+little1
+bounds:688,1836,84,52
+little2
+bounds:2,1504,27,41
+little3
+bounds:2025,1780,21,41
+offsets:0,5,32,47
+middle1
+bounds:405,1470,42,27
+offsets:0,0,47,27
+middle2
+bounds:207,1127,50,45
+offsets:0,0,55,45
+middle3
+bounds:621,1541,64,72
+offsets:0,2,64,74
+mouth1
+bounds:167,1809,79,16
+offsets:14,0,107,26
+rotate:90
+mouth2
+bounds:1084,1861,77,27
+offsets:7,0,86,27
+neck
+bounds:176,164,164,231
+rotate:90
+neck wenli
+bounds:1679,970,52,55
+offsets:0,0,63,55
+pifeng1
+bounds:2,1137,101,751
+pifeng2
+bounds:84,444,146,490
+offsets:1,0,169,490
+rotate:90
+pifeng3
+bounds:1744,1395,299,493
+rotate:180
+r arm
+bounds:607,748,189,432
+offsets:0,0,205,432
+rotate:270
+r arm B
+bounds:1095,699,189,432
+offsets:0,0,205,432
+rotate:270
+r arm2
+bounds:694,862,225,499
+rotate:270
+r ball
+bounds:1062,1874,19,14
+offsets:0,0,21,14
+r brow
+bounds:281,1542,50,17
+r down lid
+bounds:1122,1843,43,20
+offsets:2,0,49,20
+r eye shang
+bounds:1999,864,47,57
+offsets:0,0,48,57
+r forearm
+bounds:1612,703,182,404
+offsets:49,0,231,404
+rotate:270
+r forearmB
+bounds:244,692,182,403
+offsets:48,0,230,403
+rotate:270
+r hand
+bounds:1952,73,94,154
+r head
+bounds:2,318,107,267
+offsets:2,11,109,278
+r index1
+bounds:1157,1158,48,94
+r index2
+bounds:1209,1030,48,54
+offsets:2,4,50,58
+r index3
+bounds:1776,1048,35,45
+offsets:0,0,36,45
+r lid
+bounds:679,1876,40,12
+offsets:0,0,42,14
+r little1
+bounds:445,1486,33,64
+offsets:0,2,33,66
+r little2
+bounds:1689,1846,66,42
+r middle1
+bounds:144,1613,58,56
+offsets:2,2,60,58
+r middle2
+bounds:1607,1100,42,39
+r middle3
+bounds:2010,1820,35,68
+r ring1
+bounds:493,846,36,54
+offsets:1,3,37,57
+r ring2
+bounds:243,885,45,45
+offsets:0,0,48,45
+r ring3
+bounds:1917,1365,38,29
+r spec
+bounds:119,1883,7,5
+r thumb1
+bounds:1775,1412,32,64
+r thumb2
+bounds:1528,764,52,98
+offsets:0,6,52,104
+r white
+bounds:302,1874,35,14
+offsets:0,0,37,16
+ring1
+bounds:1955,1380,91,64
+offsets:1,0,92,64
+ring2
+bounds:1201,1787,40,42
+offsets:0,0,47,42
+ring3
+bounds:1973,1572,27,35
+offsets:0,0,34,58
+shadow
+bounds:1161,386,512,272
+shang1
+bounds:287,48,66,129
+offsets:0,0,83,184
+shang2
+bounds:147,1805,20,83
+offsets:0,0,25,83
+rotate:180
+sheng1
+bounds:116,1569,35,319
+sheng2
+bounds:86,1553,32,335
+offsets:0,0,32,336
+sheng3
+bounds:717,63,167,114
+offsets:0,13,167,127
+sheng4
+bounds:1914,1535,125,353
+offsets:0,0,132,353
+sheng5
+bounds:1873,786,173,111
+skirt-chashou
+bounds:688,1085,489,329
+skirt-duanshou1
+bounds:482,1253,57,20
+skirt-duanshou2
+bounds:184,1551,518,337
+offsets:0,42,518,379
+skirt2 a
+bounds:957,123,182,205
+offsets:0,16,182,221
+rotate:90
+thumb1
+bounds:1337,1822,28,66
+thumb2
+bounds:1939,1707,53,114
+offsets:0,14,54,129
+tongue_1
+bounds:819,1876,18,12
+offsets:0,0,19,12
+xiuzi1a
+bounds:1402,821,51,53
+offsets:44,9,95,71
+xiuzi1b
+bounds:1315,533,233,392
+rotate:90
+xiuzi2a
+bounds:1401,1211,89,45
+offsets:22,65,111,110
+xiuzi2b
+bounds:480,588,126,105
+offsets:0,4,140,109
+xiuzi3a
+bounds:613,1873,21,15
+xiuzi3b
+bounds:1166,1831,108,57
+xiuzi4
+bounds:305,1469,144,81
+xunzhang1
+bounds:1991,1113,55,84
+xunzhang2
+bounds:1787,1075,61,68
+xunzhang3
+bounds:566,846,46,69
+xunzhang4
+bounds:428,215,118,83
+offsets:0,0,118,84
+yachi
+bounds:183,1840,48,11
+rotate:90
+yaodai1
+bounds:584,227,403,132
+offsets:0,0,403,133
+yaodai1a2
+bounds:1461,1171,103,61
+yaodai2
+bounds:1109,93,112,115
+图层3
+bounds:1966,1608,30,120
+绷带
+bounds:342,106,242,143
+offsets:0,5,244,148

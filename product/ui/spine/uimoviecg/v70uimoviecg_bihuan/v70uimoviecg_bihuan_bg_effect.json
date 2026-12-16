@@ -1,0 +1,773 @@
+{
+"skeleton": { "hash": "siGrdJKMcp0", "spine": "4.3.17" },
+"bones": [
+	{ "name": "root" },
+	{ "name": "All", "parent": "root" },
+	{ "name": "Bg_Effect", "parent": "All" },
+	{ "name": "idle_dt01_000", "parent": "Bg_Effect" },
+	{ "name": "idle_dt01_001", "parent": "Bg_Effect" },
+	{ "name": "idle_dt01_002", "parent": "Bg_Effect" },
+	{ "name": "idle_dt01_003", "parent": "Bg_Effect" },
+	{ "name": "idle_dt02_000", "parent": "Bg_Effect" },
+	{ "name": "idle_dt02_001", "parent": "Bg_Effect" },
+	{ "name": "idle_dt02_002", "parent": "Bg_Effect" },
+	{ "name": "idle_dt02_003", "parent": "Bg_Effect" },
+	{ "name": "idle_sg01_000", "parent": "Bg_Effect" },
+	{ "name": "idle_sg01_001", "parent": "Bg_Effect" },
+	{ "name": "idle_sg01_002", "parent": "Bg_Effect" },
+	{ "name": "idle_sg01_003", "parent": "Bg_Effect" },
+	{ "name": "idle_sg02_01", "parent": "Bg_Effect" },
+	{ "name": "idle_sg02_000", "parent": "idle_sg02_01" },
+	{ "name": "idle_sg02_001", "parent": "idle_sg02_01" },
+	{ "name": "idle_sg02_002", "parent": "idle_sg02_01" },
+	{ "name": "idle_sg02_003", "parent": "idle_sg02_01" },
+	{ "name": "idle_sg03_000", "parent": "Bg_Effect" }
+],
+"slots": [
+	{ "name": "idle_dt01_000", "bone": "idle_dt01_000" },
+	{ "name": "idle_dt01_002", "bone": "idle_dt01_002" },
+	{ "name": "idle_dt01_001", "bone": "idle_dt01_001" },
+	{ "name": "idle_dt01_003", "bone": "idle_dt01_003" },
+	{ "name": "idle_dt02_000", "bone": "idle_dt02_000" },
+	{ "name": "idle_dt02_002", "bone": "idle_dt02_002" },
+	{ "name": "idle_dt02_001", "bone": "idle_dt02_001" },
+	{ "name": "idle_dt02_003", "bone": "idle_dt02_003" },
+	{ "name": "idle_sg01_000", "bone": "idle_sg01_000" },
+	{ "name": "idle_sg01_002", "bone": "idle_sg01_002" },
+	{ "name": "idle_sg01_001", "bone": "idle_sg01_001" },
+	{ "name": "idle_sg01_003", "bone": "idle_sg01_003" },
+	{ "name": "idle_sg02_000", "bone": "idle_sg02_000" },
+	{ "name": "idle_sg02_002", "bone": "idle_sg02_002" },
+	{ "name": "idle_sg02_001", "bone": "idle_sg02_001" },
+	{ "name": "idle_sg02_003", "bone": "idle_sg02_003" },
+	{ "name": "idle_sg03_000", "bone": "idle_sg03_000", "blend": "additive" }
+],
+"skins": [
+	{
+		"name": "default",
+		"attachments": {
+			"idle_dt01_000": {
+				"effect/idle_dt01_000": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 980.0, -816.0, -980.0, -816.0, -980.0, 816.0, 980.0, 816.0 ],
+					"hull": 4
+				}
+			},
+			"idle_dt01_001": {
+				"effect/idle_dt01_000": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 980.0, -816.0, -980.0, -816.0, -980.0, 816.0, 980.0, 816.0 ],
+					"hull": 4
+				}
+			},
+			"idle_dt01_002": {
+				"effect/idle_dt01_000": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 980.0, -816.0, -980.0, -816.0, -980.0, 816.0, 980.0, 816.0 ],
+					"hull": 4
+				}
+			},
+			"idle_dt01_003": {
+				"effect/idle_dt01_000": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 980.0, -816.0, -980.0, -816.0, -980.0, 816.0, 980.0, 816.0 ],
+					"hull": 4
+				}
+			},
+			"idle_dt02_000": {
+				"effect/idle_dt02_000": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 688.0, -384.0, -688.0, -384.0, -688.0, 384.0, 688.0, 384.0 ],
+					"hull": 4
+				}
+			},
+			"idle_dt02_001": {
+				"effect/idle_dt02_000": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 688.0, -384.0, -688.0, -384.0, -688.0, 384.0, 688.0, 384.0 ],
+					"hull": 4
+				}
+			},
+			"idle_dt02_002": {
+				"effect/idle_dt02_000": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 688.0, -384.0, -688.0, -384.0, -688.0, 384.0, 688.0, 384.0 ],
+					"hull": 4
+				}
+			},
+			"idle_dt02_003": {
+				"effect/idle_dt02_000": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 688.0, -384.0, -688.0, -384.0, -688.0, 384.0, 688.0, 384.0 ],
+					"hull": 4
+				}
+			},
+			"idle_sg01_000": {
+				"effect/idle_sg01_000": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 1164.0, -1020.0, -1164.0, -1020.0, -1164.0, 1020.0, 1164.0, 1020.0 ],
+					"hull": 4
+				}
+			},
+			"idle_sg01_001": {
+				"effect/idle_sg01_000": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 1164.0, -1020.0, -1164.0, -1020.0, -1164.0, 1020.0, 1164.0, 1020.0 ],
+					"hull": 4
+				}
+			},
+			"idle_sg01_002": {
+				"effect/idle_sg01_000": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 1164.0, -1020.0, -1164.0, -1020.0, -1164.0, 1020.0, 1164.0, 1020.0 ],
+					"hull": 4
+				}
+			},
+			"idle_sg01_003": {
+				"effect/idle_sg01_000": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 1164.0, -1020.0, -1164.0, -1020.0, -1164.0, 1020.0, 1164.0, 1020.0 ],
+					"hull": 4
+				}
+			},
+			"idle_sg02_000": {
+				"effect/idle_sg02_000": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 832.0, -576.0, -832.0, -576.0, -832.0, 576.0, 832.0, 576.0 ],
+					"hull": 4
+				}
+			},
+			"idle_sg02_001": {
+				"effect/idle_sg02_000": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 832.0, -576.0, -832.0, -576.0, -832.0, 576.0, 832.0, 576.0 ],
+					"hull": 4
+				}
+			},
+			"idle_sg02_002": {
+				"effect/idle_sg02_000": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 832.0, -576.0, -832.0, -576.0, -832.0, 576.0, 832.0, 576.0 ],
+					"hull": 4
+				}
+			},
+			"idle_sg02_003": {
+				"effect/idle_sg02_000": {
+					"type": "mesh",
+					"uvs": [ 1, 1, 0, 1, 0, 0, 1, 0 ],
+					"triangles": [ 1, 2, 3, 1, 3, 0 ],
+					"vertices": [ 832.0, -576.0, -832.0, -576.0, -832.0, 576.0, 832.0, 576.0 ],
+					"hull": 4
+				}
+			},
+			"idle_sg03_000": {
+				"effect/idle_sg03_000": { "width": 591, "height": 549 },
+				"effect/idle_sg03_002": { "width": 591, "height": 549 },
+				"effect/idle_sg03_004": { "width": 591, "height": 549 },
+				"effect/idle_sg03_006": { "width": 591, "height": 549 },
+				"effect/idle_sg03_008": { "width": 591, "height": 549 },
+				"effect/idle_sg03_010": { "width": 591, "height": 549 },
+				"effect/idle_sg03_012": { "width": 591, "height": 549 },
+				"effect/idle_sg03_014": { "width": 591, "height": 549 },
+				"effect/idle_sg03_016": { "width": 591, "height": 549 },
+				"effect/idle_sg03_018": { "width": 591, "height": 549 },
+				"effect/idle_sg03_020": { "width": 591, "height": 549 },
+				"effect/idle_sg03_022": { "width": 591, "height": 549 },
+				"effect/idle_sg03_024": { "width": 591, "height": 549 },
+				"effect/idle_sg03_026": { "width": 591, "height": 549 },
+				"effect/idle_sg03_028": { "width": 591, "height": 549 }
+			}
+		}
+	}
+],
+"animations": {
+	"idle": {
+		"slots": {
+			"idle_dt01_000": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 1.6666666, "color": "ffffff80" },
+					{ "time": 3.333333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "name": "effect/idle_dt01_000" },
+					{ "time": 3.333333 }
+				]
+			},
+			"idle_dt01_001": {
+				"rgba": [
+					{ "color": "ffffffff" },
+					{ "time": 0.3333333, "color": "ffffffe6" },
+					{ "time": 1, "color": "ffffffb3" },
+					{ "time": 1.6666666, "color": "ffffff80" },
+					{ "time": 3.333333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/idle_dt01_000" },
+					{ "time": 3.333333 }
+				]
+			},
+			"idle_dt01_002": {
+				"rgba": [
+					{ "time": 3.333333, "color": "ffffff00" },
+					{ "time": 6.666666, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 3.333333, "name": "effect/idle_dt01_000" }
+				]
+			},
+			"idle_dt01_003": {
+				"rgba": [
+					{ "time": 3.333333, "color": "ffffffff" },
+					{ "time": 6.666666, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 3.333333, "name": "effect/idle_dt01_000" }
+				]
+			},
+			"idle_dt02_000": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 1.6666666, "color": "ffffff80" },
+					{ "time": 3.333333, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "name": "effect/idle_dt02_000" },
+					{ "time": 3.333333 }
+				]
+			},
+			"idle_dt02_001": {
+				"rgba": [
+					{ "color": "ffffffff" },
+					{ "time": 0.3333333, "color": "ffffffe6" },
+					{ "time": 1, "color": "ffffffb3" },
+					{ "time": 1.6666666, "color": "ffffff80" },
+					{ "time": 3.333333, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/idle_dt02_000" },
+					{ "time": 3.333333 }
+				]
+			},
+			"idle_dt02_002": {
+				"rgba": [
+					{ "time": 3.333333, "color": "ffffff00" },
+					{ "time": 6.666666, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 3.333333, "name": "effect/idle_dt02_000" }
+				]
+			},
+			"idle_dt02_003": {
+				"rgba": [
+					{ "time": 3.333333, "color": "ffffffff" },
+					{ "time": 6.666666, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 3.333333, "name": "effect/idle_dt02_000" }
+				]
+			},
+			"idle_sg01_000": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.8333333, "color": "ffffff80" },
+					{ "time": 1.6666666, "color": "ffffffff" },
+					{ "time": 3.333333, "color": "ffffff00" },
+					{ "time": 5, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "name": "effect/idle_sg01_000" },
+					{ "time": 1.6666666 },
+					{ "time": 3.333333, "name": "effect/idle_sg01_000" },
+					{ "time": 5 }
+				]
+			},
+			"idle_sg01_001": {
+				"rgba": [
+					{ "color": "ffffffff" },
+					{ "time": 0.8333333, "color": "ffffff80" },
+					{ "time": 1.6666666, "color": "ffffff00" },
+					{ "time": 3.166667, "color": "ffffffe6" },
+					{ "time": 3.333333, "color": "ffffffff" },
+					{ "time": 5, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/idle_sg01_000" },
+					{ "time": 1.6666666 },
+					{ "time": 3.333333, "name": "effect/idle_sg01_000" },
+					{ "time": 5 }
+				]
+			},
+			"idle_sg01_002": {
+				"rgba": [
+					{ "time": 1.6666666, "color": "ffffff00" },
+					{ "time": 3.166667, "color": "ffffffe6" },
+					{ "time": 3.333333, "color": "ffffffff" },
+					{ "time": 5, "color": "ffffff00" },
+					{ "time": 6.666666, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 1.6666666, "name": "effect/idle_sg01_000" },
+					{ "time": 3.333333 },
+					{ "time": 5, "name": "effect/idle_sg01_000" }
+				]
+			},
+			"idle_sg01_003": {
+				"rgba": [
+					{ "time": 1.6666666, "color": "ffffffff" },
+					{ "time": 3.333333, "color": "ffffff00" },
+					{ "time": 5, "color": "ffffffff" },
+					{ "time": 6.666666, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 1.6666666, "name": "effect/idle_sg01_000" },
+					{ "time": 3.333333 },
+					{ "time": 5, "name": "effect/idle_sg01_000" }
+				]
+			},
+			"idle_sg02_000": {
+				"rgba": [
+					{ "color": "ffffff00" },
+					{ "time": 0.8333333, "color": "ffffff80" },
+					{ "time": 1.6666666, "color": "ffffffff" },
+					{ "time": 3.333333, "color": "ffffff00" },
+					{ "time": 5, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "name": "effect/idle_sg02_000" },
+					{ "time": 1.6666666 },
+					{ "time": 3.333333, "name": "effect/idle_sg02_000" },
+					{ "time": 5 }
+				]
+			},
+			"idle_sg02_001": {
+				"rgba": [
+					{ "color": "ffffffff" },
+					{ "time": 0.8333333, "color": "ffffff80" },
+					{ "time": 1.6666666, "color": "ffffff00" },
+					{ "time": 3.166667, "color": "ffffffe6" },
+					{ "time": 3.333333, "color": "ffffffff" },
+					{ "time": 5, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "name": "effect/idle_sg02_000" },
+					{ "time": 1.6666666 },
+					{ "time": 3.333333, "name": "effect/idle_sg02_000" },
+					{ "time": 5 }
+				]
+			},
+			"idle_sg02_002": {
+				"rgba": [
+					{ "time": 1.6666666, "color": "ffffff00" },
+					{ "time": 3.166667, "color": "ffffffe6" },
+					{ "time": 3.333333, "color": "ffffffff" },
+					{ "time": 5, "color": "ffffff00" },
+					{ "time": 6.666666, "color": "ffffffff" }
+				],
+				"attachment": [
+					{ "time": 1.6666666, "name": "effect/idle_sg02_000" },
+					{ "time": 3.333333 },
+					{ "time": 5, "name": "effect/idle_sg02_000" }
+				]
+			},
+			"idle_sg02_003": {
+				"rgba": [
+					{ "time": 1.6666666, "color": "ffffffff" },
+					{ "time": 3.333333, "color": "ffffff00" },
+					{ "time": 5, "color": "ffffffff" },
+					{ "time": 6.666666, "color": "ffffff00" }
+				],
+				"attachment": [
+					{ "time": 1.6666666, "name": "effect/idle_sg02_000" },
+					{ "time": 3.333333 },
+					{ "time": 5, "name": "effect/idle_sg02_000" }
+				]
+			},
+			"idle_sg03_000": {
+				"attachment": [
+					{ "name": "effect/idle_sg03_000" },
+					{ "time": 0.1, "name": "effect/idle_sg03_002" },
+					{ "time": 0.23333333, "name": "effect/idle_sg03_004" },
+					{ "time": 0.3333333, "name": "effect/idle_sg03_006" },
+					{ "time": 0.4333333, "name": "effect/idle_sg03_008" },
+					{ "time": 0.5666666, "name": "effect/idle_sg03_010" },
+					{ "time": 0.6666667, "name": "effect/idle_sg03_012" },
+					{ "time": 0.7666666, "name": "effect/idle_sg03_014" },
+					{ "time": 0.9, "name": "effect/idle_sg03_016" },
+					{ "time": 1, "name": "effect/idle_sg03_018" },
+					{ "time": 1.1, "name": "effect/idle_sg03_020" },
+					{ "time": 1.2333333, "name": "effect/idle_sg03_022" },
+					{ "time": 1.3333334, "name": "effect/idle_sg03_024" },
+					{ "time": 1.4333333, "name": "effect/idle_sg03_026" },
+					{ "time": 1.5666667, "name": "effect/idle_sg03_028" },
+					{ "time": 1.6666666, "name": "effect/idle_sg03_000" },
+					{ "time": 1.7666667, "name": "effect/idle_sg03_002" },
+					{ "time": 1.9, "name": "effect/idle_sg03_004" },
+					{ "time": 2, "name": "effect/idle_sg03_006" },
+					{ "time": 2.1, "name": "effect/idle_sg03_008" },
+					{ "time": 2.233333, "name": "effect/idle_sg03_010" },
+					{ "time": 2.333333, "name": "effect/idle_sg03_012" },
+					{ "time": 2.4333334, "name": "effect/idle_sg03_014" },
+					{ "time": 2.5666666, "name": "effect/idle_sg03_016" },
+					{ "time": 2.666667, "name": "effect/idle_sg03_018" },
+					{ "time": 2.766667, "name": "effect/idle_sg03_020" },
+					{ "time": 2.9, "name": "effect/idle_sg03_022" },
+					{ "time": 3, "name": "effect/idle_sg03_024" },
+					{ "time": 3.1, "name": "effect/idle_sg03_026" },
+					{ "time": 3.233333, "name": "effect/idle_sg03_028" },
+					{ "time": 3.333333, "name": "effect/idle_sg03_000" },
+					{ "time": 3.4333334, "name": "effect/idle_sg03_002" },
+					{ "time": 3.5666666, "name": "effect/idle_sg03_004" },
+					{ "time": 3.666667, "name": "effect/idle_sg03_006" },
+					{ "time": 3.766667, "name": "effect/idle_sg03_008" },
+					{ "time": 3.9, "name": "effect/idle_sg03_010" },
+					{ "time": 4, "name": "effect/idle_sg03_012" },
+					{ "time": 4.1, "name": "effect/idle_sg03_014" },
+					{ "time": 4.233333, "name": "effect/idle_sg03_016" },
+					{ "time": 4.333333, "name": "effect/idle_sg03_018" },
+					{ "time": 4.433333, "name": "effect/idle_sg03_020" },
+					{ "time": 4.566666, "name": "effect/idle_sg03_022" },
+					{ "time": 4.666666, "name": "effect/idle_sg03_024" },
+					{ "time": 4.766667, "name": "effect/idle_sg03_026" },
+					{ "time": 4.9, "name": "effect/idle_sg03_028" },
+					{ "time": 5, "name": "effect/idle_sg03_000" },
+					{ "time": 5.1, "name": "effect/idle_sg03_002" },
+					{ "time": 5.233333, "name": "effect/idle_sg03_004" },
+					{ "time": 5.333333, "name": "effect/idle_sg03_006" },
+					{ "time": 5.433333, "name": "effect/idle_sg03_008" },
+					{ "time": 5.566666, "name": "effect/idle_sg03_010" },
+					{ "time": 5.666666, "name": "effect/idle_sg03_012" },
+					{ "time": 5.766667, "name": "effect/idle_sg03_014" },
+					{ "time": 5.9, "name": "effect/idle_sg03_016" },
+					{ "time": 6, "name": "effect/idle_sg03_018" },
+					{ "time": 6.1, "name": "effect/idle_sg03_020" },
+					{ "time": 6.233333, "name": "effect/idle_sg03_022" },
+					{ "time": 6.333333, "name": "effect/idle_sg03_024" },
+					{ "time": 6.433333, "name": "effect/idle_sg03_026" },
+					{ "time": 6.566666, "name": "effect/idle_sg03_028" },
+					{ "time": 6.666666, "name": "effect/idle_sg03_000" }
+				]
+			}
+		},
+		"bones": {
+			"idle_dt01_000": {
+				"translate": [
+					{ "x": -866.6474, "y": -533.3214 },
+					{ "time": 3.333333, "x": -986.6448, "y": -575.5426 }
+				],
+				"scale": [
+					{ "x": 0.644452, "y": 0.644452 },
+					{ "time": 3.333333, "x": 0.7732282, "y": 0.7732282 }
+				]
+			},
+			"idle_dt01_001": {
+				"translate": [
+					{ "x": -986.6448, "y": -575.5426 },
+					{ "time": 3.333333, "x": -1106.642, "y": -617.764 }
+				],
+				"scale": [
+					{ "x": 0.7732282, "y": 0.7732282 },
+					{ "time": 3.333333, "x": 0.9020045, "y": 0.9020045 }
+				]
+			},
+			"idle_dt01_002": {
+				"translate": [
+					{ "time": 3.333333, "x": -866.6474, "y": -533.3214 },
+					{ "time": 6.666666, "x": -986.6448, "y": -575.5426 }
+				],
+				"scale": [
+					{ "time": 3.333333, "x": 0.644452, "y": 0.644452 },
+					{ "time": 6.666666, "x": 0.7732282, "y": 0.7732282 }
+				]
+			},
+			"idle_dt01_003": {
+				"translate": [
+					{ "time": 3.333333, "x": -986.6448, "y": -575.5426 },
+					{ "time": 6.666666, "x": -1106.642, "y": -617.764 }
+				],
+				"scale": [
+					{ "time": 3.333333, "x": 0.7732282, "y": 0.7732282 },
+					{ "time": 6.666666, "x": 0.9020045, "y": 0.9020045 }
+				]
+			},
+			"idle_dt02_000": {
+				"translate": [
+					{ "x": 706.6089, "y": 645.4424 },
+					{ "time": 3.333333, "x": 742.317, "y": 748.2814 }
+				],
+				"scale": [
+					{ "x": 0.6017738, "y": 0.6017738 },
+					{ "time": 3.333333, "x": 0.6173023, "y": 0.6173023 }
+				]
+			},
+			"idle_dt02_001": {
+				"translate": [
+					{ "x": 742.317, "y": 748.2814 },
+					{ "time": 3.333333, "x": 818.0181, "y": 891.1135 }
+				],
+				"scale": [
+					{ "x": 0.6173023, "y": 0.6173023 },
+					{ "time": 3.333333, "x": 0.6328308, "y": 0.6328308 }
+				]
+			},
+			"idle_dt02_002": {
+				"translate": [
+					{ "time": 3.333333, "x": 706.6089, "y": 645.4424 },
+					{ "time": 6.666666, "x": 742.317, "y": 748.2814 }
+				],
+				"scale": [
+					{ "time": 3.333333, "x": 0.6017738, "y": 0.6017738 },
+					{ "time": 6.666666, "x": 0.6173023, "y": 0.6173023 }
+				]
+			},
+			"idle_dt02_003": {
+				"translate": [
+					{ "time": 3.333333, "x": 742.317, "y": 748.2814 },
+					{ "time": 6.666666, "x": 818.0181, "y": 891.1135 }
+				],
+				"scale": [
+					{ "time": 3.333333, "x": 0.6173023, "y": 0.6173023 },
+					{ "time": 6.666666, "x": 0.6328308, "y": 0.6328308 }
+				]
+			},
+			"idle_sg01_000": {
+				"rotate": [
+					{},
+					{ "time": 1.6666666, "value": -7.118866 },
+					{ "time": 3.333333 },
+					{ "time": 5, "value": -7.118866 }
+				],
+				"translate": [
+					{ "x": -336.9912, "y": -464.5897 }
+				],
+				"scale": [
+					{ "x": 0.589992, "y": 0.589992 }
+				]
+			},
+			"idle_sg01_001": {
+				"rotate": [
+					{ "value": -7.118866 },
+					{ "time": 1.6666666, "value": -8.729813 },
+					{ "time": 3.333333, "value": -7.118866 },
+					{ "time": 5, "value": -8.729813 }
+				],
+				"translate": [
+					{ "x": -336.9912, "y": -464.5897 }
+				],
+				"scale": [
+					{ "x": 0.589992, "y": 0.589992 }
+				]
+			},
+			"idle_sg01_002": {
+				"rotate": [
+					{ "time": 1.6666666 },
+					{ "time": 3.333333, "value": -7.118866 },
+					{ "time": 5 },
+					{ "time": 6.666666, "value": -7.118866 }
+				],
+				"translate": [
+					{ "x": -336.9912, "y": -464.5897 }
+				],
+				"scale": [
+					{ "x": 0.589992, "y": 0.589992 }
+				]
+			},
+			"idle_sg01_003": {
+				"rotate": [
+					{ "time": 1.6666666, "value": -7.118866 },
+					{ "time": 3.333333, "value": -14.237732 },
+					{ "time": 5, "value": -7.118866 },
+					{ "time": 6.666666, "value": -14.237732 }
+				],
+				"translate": [
+					{ "time": 1.6666666, "x": -336.9912, "y": -464.5897 }
+				],
+				"scale": [
+					{ "time": 1.6666666, "x": 0.589992, "y": 0.589992 }
+				]
+			},
+			"idle_sg02_000": {
+				"rotate": [
+					{},
+					{ "time": 1.6666666, "value": -10.54554 },
+					{ "time": 3.333333 },
+					{ "time": 5, "value": -10.54554 }
+				],
+				"translate": [
+					{ "x": 1163.9763, "y": 651.1023 }
+				],
+				"scale": [
+					{ "x": 0.58, "y": 0.58 }
+				]
+			},
+			"idle_sg02_01": {
+				"translate": [
+					{ "x": 69.86987, "y": 99.28907 }
+				]
+			},
+			"idle_sg02_001": {
+				"rotate": [
+					{ "value": -10.54554 },
+					{ "time": 1.6666666, "value": -21.09108 },
+					{ "time": 3.333333, "value": -10.54554 },
+					{ "time": 5, "value": -21.09108 }
+				],
+				"translate": [
+					{ "x": 1163.9763, "y": 651.1023 }
+				],
+				"scale": [
+					{ "x": 0.58, "y": 0.58 }
+				]
+			},
+			"idle_sg02_002": {
+				"rotate": [
+					{ "time": 1.6666666 },
+					{ "time": 3.333333, "value": -10.54554 },
+					{ "time": 5 },
+					{ "time": 6.666666, "value": -10.54554 }
+				],
+				"translate": [
+					{ "time": 1.6666666, "x": 1163.9763, "y": 651.1023 }
+				],
+				"scale": [
+					{ "time": 1.6666666, "x": 0.58, "y": 0.58 }
+				]
+			},
+			"idle_sg02_003": {
+				"rotate": [
+					{ "time": 1.6666666, "value": -10.54554 },
+					{ "time": 3.333333, "value": -21.09108 },
+					{ "time": 5, "value": -10.54554 },
+					{ "time": 6.666666, "value": -21.09108 }
+				],
+				"translate": [
+					{ "time": 1.6666666, "x": 1163.9763, "y": 651.1023 }
+				],
+				"scale": [
+					{ "time": 1.6666666, "x": 0.58, "y": 0.58 }
+				]
+			},
+			"idle_sg03_000": {
+				"rotate": [
+					{ "value": -10.58374 }
+				],
+				"translate": [
+					{ "x": 265.0454, "y": 68.60005 }
+				],
+				"scale": [
+					{ "x": 2.666, "y": 2.666 }
+				]
+			}
+		},
+		"attachments": {
+			"default": {
+				"idle_sg01_000": {
+					"effect/idle_sg01_000": {
+						"deform": [
+							{
+								"vertices": [ -837.1691, -844.92, -837.1691, -844.92, -837.1691, -844.919, -837.1691, -844.919 ]
+							}
+						]
+					}
+				},
+				"idle_sg01_001": {
+					"effect/idle_sg01_000": {
+						"deform": [
+							{
+								"vertices": [ -837.1691, -844.92, -837.1691, -844.92, -837.1691, -844.919, -837.1691, -844.919 ]
+							}
+						]
+					}
+				},
+				"idle_sg01_002": {
+					"effect/idle_sg01_000": {
+						"deform": [
+							{
+								"vertices": [ -837.1691, -844.92, -837.1691, -844.92, -837.1691, -844.919, -837.1691, -844.919 ]
+							}
+						]
+					}
+				},
+				"idle_sg01_003": {
+					"effect/idle_sg01_000": {
+						"deform": [
+							{
+								"time": 1.6666666,
+								"vertices": [ -837.1691, -844.92, -837.1691, -844.92, -837.1691, -844.919, -837.1691, -844.919 ]
+							}
+						]
+					}
+				},
+				"idle_sg02_000": {
+					"effect/idle_sg02_000": {
+						"deform": [
+							{
+								"vertices": [ 744.8642, 336.0281, 744.8634, 336.0281, 744.8634, 336.0284, 744.8642, 336.0284 ]
+							}
+						]
+					}
+				},
+				"idle_sg02_001": {
+					"effect/idle_sg02_000": {
+						"deform": [
+							{
+								"vertices": [ 744.8642, 336.0281, 744.8634, 336.0281, 744.8634, 336.0284, 744.8642, 336.0284 ]
+							}
+						]
+					}
+				},
+				"idle_sg02_002": {
+					"effect/idle_sg02_000": {
+						"deform": [
+							{
+								"time": 1.6666666,
+								"vertices": [ 744.8642, 336.0281, 744.8634, 336.0281, 744.8634, 336.0284, 744.8642, 336.0284 ]
+							}
+						]
+					}
+				},
+				"idle_sg02_003": {
+					"effect/idle_sg02_000": {
+						"deform": [
+							{
+								"time": 1.6666666,
+								"vertices": [ 744.8642, 336.0281, 744.8634, 336.0281, 744.8634, 336.0284, 744.8642, 336.0284 ]
+							}
+						]
+					}
+				}
+			}
+		}
+	}
+}
+}

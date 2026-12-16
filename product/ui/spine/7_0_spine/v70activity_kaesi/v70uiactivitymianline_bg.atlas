@@ -1,0 +1,48 @@
+
+v70uiactivitymianline_bg.webp
+size: 2048, 2048
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+Bg
+  rotate: false
+  xy: 2, 560
+  size: 1921, 1081
+  orig: 1921, 1081
+  offset: 0, 0
+  index: -1
+Bg_red_1
+  rotate: false
+  xy: 277, 175
+  size: 1002, 383
+  orig: 1002, 383
+  offset: 0, 0
+  index: -1
+Bg_red_2
+  rotate: false
+  xy: 2, 98
+  size: 699, 460
+  orig: 699, 460
+  offset: 0, 0
+  index: -1
+Bg_red_3
+  rotate: 270
+  xy: 1360, 87
+  size: 572, 686
+  orig: 664, 891
+  offset: 92, 205
+  index: -1
+Bg_red_4
+  rotate: false
+  xy: 296, 2
+  size: 805, 511
+  orig: 805, 511
+  offset: 0, 0
+  index: -1
+Bg_red_5
+  rotate: true
+  xy: 363, 312
+  size: 246, 838
+  orig: 246, 838
+  offset: 0, 0
+  index: -1

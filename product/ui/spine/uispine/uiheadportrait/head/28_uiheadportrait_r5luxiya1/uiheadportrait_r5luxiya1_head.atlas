@@ -1,0 +1,439 @@
+uiheadportrait_r5luxiya1_head.webp
+	size: 1024, 512
+	filter: Linear, Linear
+	scale: 0.25
+Role_aerfa_10
+	bounds: 103, 234, 75, 131
+	rotate: 90
+Role_aerfa_11
+	bounds: 926, 265, 70, 93
+Role_aerfa_12
+	bounds: 978, 204, 37, 62
+Role_aerfa_13
+	bounds: 345, 353, 31, 27
+Role_aerfa_14
+	bounds: 992, 451, 21, 59
+Role_aerfa_15
+	bounds: 587, 334, 28, 63
+Role_aerfa_16
+	bounds: 780, 399, 38, 110
+Role_aerfa_17
+	bounds: 932, 189, 29, 97
+Role_aerfa_18
+	bounds: 160, 232, 47, 101
+	rotate: 90
+Role_aerfa_19
+	bounds: 892, 102, 47, 110
+	rotate: 180
+Role_aerfa_2
+	bounds: 450, 332, 18, 67
+Role_aerfa_20
+	bounds: 297, 191, 34, 51
+Role_aerfa_21
+	bounds: 322, 326, 49, 48
+Role_aerfa_22
+	bounds: 250, 260, 78, 156
+	rotate: 270
+Role_aerfa_23
+	bounds: 283, 2, 52, 131
+	rotate: 90
+Role_aerfa_24
+	bounds: 14, 365, 33, 133
+	offsets: 0, 0, 40, 133
+Role_aerfa_25
+	bounds: 67, 4, 58, 43
+Role_aerfa_26
+	bounds: 12, 499, 39, 7
+	offsets: 0, 0, 41, 7
+Role_aerfa_27
+	bounds: 32, 503, 31, 7
+	offsets: 0, 0, 32, 7
+Role_aerfa_28
+	bounds: 82, 285, 50, 24
+	offsets: 0, 1, 50, 25
+Role_aerfa_29
+	bounds: 2, 208, 39, 25
+	offsets: 0, 0, 40, 25
+Role_aerfa_3
+	bounds: 934, 124, 26, 64
+Role_aerfa_30
+	bounds: 2, 95, 45, 17
+Role_aerfa_31
+	bounds: 307, 340, 44, 15
+Role_aerfa_32
+	bounds: 278, 496, 36, 14
+Role_aerfa_33
+	bounds: 315, 290, 34, 14
+Role_aerfa_34
+	bounds: 2, 179, 32, 12
+Role_aerfa_35
+	bounds: 2, 293, 31, 12
+Role_aerfa_36
+	bounds: 169, 498, 28, 12
+Role_aerfa_37
+	bounds: 261, 235, 60, 86
+	rotate: 90
+Role_aerfa_38
+	bounds: 880, 350, 60, 93
+	offsets: 2, 0, 62, 93
+	rotate: 180
+Role_aerfa_39
+	bounds: 2, 443, 19, 18
+Role_aerfa_4
+	bounds: 66, 235, 25, 12
+Role_aerfa_40
+	bounds: 213, 287, 26, 22
+Role_aerfa_41
+	bounds: 318, 355, 29, 10
+Role_aerfa_42
+	bounds: 204, 327, 126, 183
+	rotate: 180
+Role_aerfa_43
+	bounds: 48, 484, 15, 14
+Role_aerfa_44
+	bounds: 2, 464, 13, 12
+Role_aerfa_45
+	bounds: 2, 189, 30, 18
+Role_aerfa_46
+	bounds: 69, 151, 39, 21
+Role_aerfa_47
+	bounds: 300, 34, 24, 49
+Role_aerfa_48
+	bounds: 923, 44, 63, 144
+Role_aerfa_49
+	bounds: 942, 444, 50, 61
+Role_aerfa_5
+	bounds: 876, 255, 60, 132
+	rotate: 180
+Role_aerfa_50
+	bounds: 916, 23, 34, 134
+	rotate: 180
+Role_aerfa_51
+	bounds: 903, 359, 91, 98
+	rotate: 90
+Role_aerfa_52
+	bounds: 40, 407, 16, 82
+	rotate: 180
+Role_aerfa_53
+	bounds: 331, 279, 231, 116
+	rotate: 90
+Role_aerfa_54
+	bounds: 2, 368, 31, 142
+	offsets: 0, 0, 35, 142
+Role_aerfa_55
+	bounds: 52, 310, 194, 200
+	rotate: 180
+Role_aerfa_56
+	bounds: 924, 431, 69, 79
+Role_aerfa_57
+	bounds: 10, 243, 91, 144
+Role_aerfa_58
+	bounds: 941, 315, 78, 104
+Role_aerfa_6
+	bounds: 183, 410, 24, 92
+Role_aerfa_7
+	bounds: 182, 11, 39, 53
+Role_aerfa_8
+	bounds: 364, 468, 37, 42
+Role_aerfa_9
+	bounds: 949, 184, 40, 93
+huo_00000
+	bounds: 715, 274, 65, 61
+	offsets: 10, 1, 80, 69
+	rotate: 90
+huo_00001
+	bounds: 674, 97, 67, 58
+	offsets: 9, 4, 80, 69
+	rotate: 270
+huo_00002
+	bounds: 720, 413, 67, 58
+	offsets: 10, 4, 80, 69
+	rotate: 90
+huo_00003
+	bounds: 827, 121, 67, 57
+	offsets: 8, 5, 80, 69
+	rotate: 90
+huo_00004
+	bounds: 680, 207, 65, 65
+	offsets: 8, 1, 80, 69
+	rotate: 90
+huo_00005
+	bounds: 618, 436, 66, 64
+	offsets: 10, 1, 80, 69
+	rotate: 90
+huo_00006
+	bounds: 774, 273, 66, 61
+	offsets: 10, 1, 80, 69
+	rotate: 270
+huo_00007
+	bounds: 617, 334, 63, 62
+	offsets: 11, 3, 80, 69
+	rotate: 90
+huo_00008
+	bounds: 580, 2, 67, 65
+	offsets: 9, 2, 80, 69
+	rotate: 90
+huo_00009
+	bounds: 710, 150, 63, 63
+	offsets: 10, 1, 80, 69
+huo_00010
+	bounds: 735, 2, 64, 60
+	offsets: 10, 3, 80, 69
+	rotate: 90
+huo_00011
+	bounds: 764, 334, 65, 60
+	offsets: 9, 3, 80, 69
+	rotate: 90
+huo_00012
+	bounds: 578, 385, 64, 64
+	offsets: 11, 0, 80, 69
+huo_00013
+	bounds: 544, 212, 66, 61
+	offsets: 10, 3, 80, 69
+	rotate: 90
+huo_00014
+	bounds: 2, 229, 74, 62
+	offsets: 3, 2, 80, 69
+	rotate: 180
+huo_00015
+	bounds: 418, 5, 65, 65
+	offsets: 10, 3, 80, 69
+	rotate: 90
+huo_00016
+	bounds: 116, 24, 64, 66
+	offsets: 10, 3, 80, 69
+huo_00017
+	bounds: 492, 236, 64, 62
+	offsets: 10, 2, 80, 69
+	rotate: 90
+huo_00018
+	bounds: 520, 3, 65, 60
+	offsets: 9, 2, 80, 69
+	rotate: 90
+huo_00019
+	bounds: 424, 84, 68, 64
+	offsets: 8, 0, 80, 69
+huo_00020
+	bounds: 41, 169, 65, 62
+	offsets: 9, 1, 80, 69
+	rotate: 90
+huo_00021
+	bounds: 347, 103, 65, 63
+	offsets: 9, 0, 80, 69
+	rotate: 180
+huo_00022
+	bounds: 390, 209, 68, 63
+	offsets: 6, 0, 80, 69
+	rotate: 90
+huo_00023
+	bounds: 207, 119, 66, 63
+	offsets: 8, 0, 80, 69
+	rotate: 90
+huo_00024
+	bounds: 260, 78, 67, 63
+	offsets: 7, 0, 80, 69
+	rotate: 180
+huo_00025
+	bounds: 226, 183, 70, 65
+	offsets: 5, 1, 80, 69
+huo_00026
+	bounds: 102, 183, 68, 65
+	offsets: 7, 0, 80, 69
+	rotate: 90
+huo_00027
+	bounds: 326, 186, 67, 62
+	offsets: 7, 2, 80, 69
+	rotate: 90
+huo_00028
+	bounds: 322, 447, 67, 63
+	offsets: 6, 0, 80, 69
+	rotate: 180
+huo_00029
+	bounds: 158, 66, 66, 60
+	offsets: 7, 3, 80, 69
+huo_00030
+	bounds: 2, 7, 64, 66
+	offsets: 8, 1, 80, 69
+	rotate: 180
+huo_00031
+	bounds: 501, 419, 65, 58
+	offsets: 7, 4, 80, 69
+	rotate: 90
+huo_00032
+	bounds: 480, 40, 65, 64
+	offsets: 7, 0, 80, 69
+	rotate: 270
+huo_00033
+	bounds: 450, 445, 65, 63
+	offsets: 7, 0, 80, 69
+	rotate: 90
+huo_00034
+	bounds: 168, 164, 69, 65
+	offsets: 4, 0, 80, 69
+	rotate: 90
+huo_00035
+	bounds: 522, 362, 67, 60
+	offsets: 7, 1, 80, 69
+huo_00036
+	bounds: 462, 125, 66, 62
+	offsets: 8, 1, 80, 69
+huo_00037
+	bounds: 111, 124, 70, 61
+	offsets: 8, 2, 80, 69
+	rotate: 180
+huo_00038
+	bounds: 449, 265, 71, 62
+	offsets: 5, 1, 80, 69
+	rotate: 90
+huo_00039
+	bounds: 71, 89, 70, 61
+	offsets: 9, 2, 80, 69
+huo_00040
+	bounds: 483, 317, 69, 63
+	offsets: 7, 1, 80, 69
+huo_00041
+	bounds: 554, 447, 66, 63
+	offsets: 8, 1, 80, 69
+	rotate: 180
+huo_00042
+	bounds: 527, 100, 68, 64
+	offsets: 9, 0, 80, 69
+	rotate: 270
+huo_00043
+	bounds: 219, 14, 72, 63
+	offsets: 5, 0, 80, 69
+	rotate: 270
+huo_00044
+	bounds: 381, 33, 68, 64
+	offsets: 8, 0, 80, 69
+	rotate: 270
+huo_00045
+	bounds: 450, 378, 64, 65
+	offsets: 10, 0, 80, 69
+huo_00046
+	bounds: 43, 47, 68, 67
+	offsets: 8, 2, 80, 69
+	rotate: 180
+huo_00047
+	bounds: 281, 126, 65, 65
+	offsets: 10, 0, 80, 69
+huo_00048
+	bounds: 636, 157, 68, 64
+	offsets: 10, 0, 80, 69
+huo_00049
+	bounds: 675, 2, 70, 60
+	offsets: 7, 3, 80, 69
+	rotate: 90
+huo_00050
+	bounds: 624, 52, 67, 61
+	offsets: 8, 2, 80, 69
+huo_00051
+	bounds: 795, 3, 67, 62
+	offsets: 9, 2, 80, 69
+	rotate: 90
+huo_00052
+	bounds: 773, 66, 68, 63
+	offsets: 10, 1, 80, 69
+	rotate: 270
+huo_00053
+	bounds: 823, 314, 63, 60
+	offsets: 10, 4, 80, 69
+huo_00054
+	bounds: 834, 256, 66, 60
+	offsets: 9, 3, 80, 69
+huo_00055
+	bounds: 806, 196, 69, 60
+	offsets: 8, 3, 80, 69
+	rotate: 270
+huo_00056
+	bounds: 770, 125, 70, 59
+	offsets: 8, 3, 80, 69
+	rotate: 270
+huo_00057
+	bounds: 716, 73, 65, 60
+	offsets: 11, 4, 80, 69
+	rotate: 90
+huo_00058
+	bounds: 738, 220, 68, 61
+	offsets: 9, 5, 80, 69
+	rotate: 180
+huo_00059
+	bounds: 810, 443, 67, 59
+	offsets: 10, 5, 80, 69
+	rotate: 270
+huo_00060
+	bounds: 861, 190, 65, 58
+	offsets: 8, 5, 80, 69
+	rotate: 90
+huo_00061
+	bounds: 821, 378, 68, 57
+	offsets: 8, 5, 80, 69
+	rotate: 90
+huo_00062
+	bounds: 868, 443, 63, 56
+	offsets: 9, 5, 80, 69
+	rotate: 90
+huo_00063
+	bounds: 683, 440, 70, 57
+	offsets: 5, 4, 80, 69
+	rotate: 270
+huo_00064
+	bounds: 855, 2, 68, 57
+	offsets: 8, 5, 80, 69
+	rotate: 90
+huo_00065
+	bounds: 838, 65, 64, 59
+	offsets: 10, 3, 80, 69
+	rotate: 270
+huo_00066
+	bounds: 576, 165, 70, 61
+	offsets: 6, 3, 80, 69
+	rotate: 90
+huo_00067
+	bounds: 710, 347, 70, 62
+	offsets: 6, 2, 80, 69
+	rotate: 90
+huo_00068
+	bounds: 607, 115, 66, 61
+	offsets: 9, 1, 80, 69
+huo_00069
+	bounds: 631, 222, 68, 61
+	offsets: 8, 3, 80, 69
+	rotate: 90
+huo_00070
+	bounds: 375, 146, 69, 62
+	offsets: 5, 2, 80, 69
+huo_00071
+	bounds: 548, 283, 69, 62
+	offsets: 7, 1, 80, 69
+	rotate: 270
+huo_00072
+	bounds: 564, 60, 68, 63
+	offsets: 8, 0, 80, 69
+	rotate: 270
+huo_00073
+	bounds: 598, 264, 68, 61
+	offsets: 8, 3, 80, 69
+	rotate: 90
+huo_00074
+	bounds: 435, 180, 66, 67
+	offsets: 10, 2, 80, 69
+	rotate: 90
+huo_00075
+	bounds: 501, 164, 66, 65
+	offsets: 9, 0, 80, 69
+huo_00076
+	bounds: 314, 40, 68, 66
+	offsets: 8, 3, 80, 69
+	rotate: 90
+huo_00077
+	bounds: 2, 113, 69, 65
+	offsets: 6, 4, 80, 69
+	rotate: 180
+huo_00078
+	bounds: 652, 385, 67, 60
+	offsets: 8, 3, 80, 69
+huo_00079
+	bounds: 660, 291, 68, 58
+	offsets: 6, 5, 80, 69
+	rotate: 90
